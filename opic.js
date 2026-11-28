@@ -554,6 +554,24 @@
         answer: "A: Hi, I got a message saying my package was delivered.\nB: Do you know which locker it's in?\nA: I'm not sure. Could you help me check?\nB: Of course. What's your apartment number?\nA: It's 1203.\nB: It looks like locker 18, by the side entrance.\nA: I see. Where can I find the access code?\nB: It's in the delivery text message.\nA: Got it. Thanks for your help.\nB: You're welcome. Let me know if it doesn't open.",
         vocab: [["package was delivered", "택배가 배달되다"], ["access code", "출입·이용 비밀번호"], ["by the side entrance", "옆 출입구 옆에"]]
       }
+    },
+    "2026-11-29": {
+      current: {
+        title: "교통 문제로 약속에 늦을 뻔한 경험",
+        intro: "이동 중 예상치 못한 문제가 생겨 계획을 바꾼 경험을 이야기해 보세요. 실제 시험문제가 아니라 AL 연습용 예시입니다.",
+        questions: ["Tell me about a time when a transportation problem disrupted your plans. What happened, and how did things turn out?"],
+        idea: "어디에 가려 했는지와 원래 계획, 문제가 생겼을 때의 감정과 대처, 주변 풍경을 묘사하고 뜻밖의 결과로 마무리합니다.",
+        answer: "Last spring, I was heading downtown to meet a friend for lunch. I planned to take the subway, but a signal problem stopped our train between stations. I felt anxious because I was already late. When the doors opened, I followed signs to a bus stop and asked which bus went downtown. The street was crowded, and buses crawled past rows of cherry trees. I arrived twenty minutes late, but my friend had found a quiet café nearby. We shared lunch there and laughed about my detour. Somehow, the delay led us to a place we liked even more.",
+        vocab: [["signal problem", "신호 문제"], ["run late", "늦다·지각하다"], ["follow the signs", "표지판을 따라가다"], ["inch past", "천천히 지나가다"], ["end up", "결국 ~하게 되다"]]
+      },
+      life: {
+        title: "카페에서 와이파이 비밀번호 묻기",
+        intro: "카페에서 와이파이 연결이 필요해 직원에게 비밀번호를 묻는 짧은 생활 영어 대화입니다.",
+        questions: ["Ask a café worker for the Wi-Fi password and check how long you can use the table."],
+        idea: "와이파이가 있는지 묻고 비밀번호와 이용 시간을 간단히 확인합니다.",
+        answer: "A: Excuse me, do you have Wi-Fi here?\nB: Yes, we do.\nA: Could I get the password, please?\nB: Sure. It's written on your receipt.\nA: Oh, I see it. Is there a time limit?\nB: You can stay for two hours.\nA: That's fine. Do I need to order anything else?\nB: No, you're all set.\nA: Great, thank you for your help.\nB: You're welcome. Enjoy your coffee!",
+        vocab: [["Could I get the password?", "비밀번호를 알려주실 수 있나요?"], ["time limit", "이용 시간 제한"], ["You're all set.", "이제 준비됐어요·괜찮습니다."]]
+      }
     }
   };
   const topicForDay = day => dailyHistory[dateKeyForDay(day)]?.current || daily.current;
@@ -578,7 +596,7 @@
       box.className = "callout";
       stockCallout.before(box);
     }
-    box.innerHTML = '<strong>주식 전망 · 2026-11-28 (최신 거래일 자료: 11-27)</strong><p><b>국내 · “코스피 4.3% 상승 4,900선 회복…코스닥 8%대 급등” · 연합뉴스 · 2026-11-27</b><br>전망 한 줄: 코스피 4.34%, 코스닥 8.13% 급등은 확인된 사실입니다. 급반등이 이어질지는 불확실하므로 다음 거래일에 상승 확산과 외국인·기관 수급이 지속되는지 확인할 필요가 있습니다. <a href="https://www.yna.co.kr/view/AKR20261127120400008" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><p><b>해외 · “How major US stock indexes fared Friday 11/27/2026” · AP · 2026-11-27</b><br>전망 한 줄: 11월 27일 S&amp;P 500은 1.6% 상승해 주간 5.6% 올랐다는 사실과 달리, 랠리가 추세로 이어질지는 아직 불확실합니다. 최근 기술주 변동성이 컸던 만큼 다음 주 경제지표와 투자심리가 관건입니다. <a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><small>확인된 시장 사실과 전망을 구분한 요약이며 매매 추천이 아닙니다.</small>';
+    box.innerHTML = '<strong>주식 전망 · 2026-11-29 (최신 거래일: 11-27)</strong><p><b>국내 · “강세장은 비관 속에서 태어난다” · 연합뉴스 · 2026-11-28</b><br>전망 한 줄: 코스피가 11월 27일 4.34% 급등한 것은 확인된 사실이지만, 연합뉴스가 전한 증권가 분석도 변동성·수급 불확실성을 짚습니다. 다음 주에는 상승세 지속 여부와 외국인 수급을 확인할 필요가 있습니다. <a href="https://www.yna.co.kr/view/AKR20261127065700980" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><p><b>해외 · “How major US stock indexes fared Friday 11/27/2026” · AP · 2026-11-27</b><br>전망 한 줄: S&amp;P 500이 11월 27일 1.6% 상승하고 주간 5.6% 오른 것은 확인된 사실입니다. 다만 급등이 추세로 이어질지는 불확실하며, 최근 기술주 변동성과 향후 경제지표를 살펴볼 필요가 있습니다. <a href="https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><small>확인된 사실과 전망을 구분한 요약이며 매매 추천이 아닙니다.</small>';
   }
 
   if (!document.getElementById("opic-questions")) return;
