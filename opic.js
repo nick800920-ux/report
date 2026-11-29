@@ -557,12 +557,12 @@
     },
     "2026-11-30": {
       current: {
-        title: "집에서 보내는 조용한 저녁 시간",
-        intro: "집에서 저녁 시간을 보내는 평소 습관과, 예상 밖의 작은 문제를 해결한 경험을 이야기해 보세요. 특정 실제 시험문제가 아닌 OPIc AL 연습 예시입니다.",
-        questions: ["Describe how you usually spend a quiet evening at home. Tell me about a time when something unexpected changed your routine."],
-        idea: "평소 저녁 습관과 장소를 소개하고, 계획에 생긴 문제와 감정·대응을 설명하세요. 집 안의 소리나 풍경을 묘사하고, 뜻밖의 결과로 마무리합니다.",
-        answer: "On most weekdays, I spend a quiet hour at home after dinner. I usually make tea, then sit by the living-room window and read or listen to music. Last week, I had planned to finish a report, but the internet suddenly stopped working. I felt frustrated because the deadline was close. After checking the router, I moved to the kitchen, where my phone still had a signal, and downloaded the file. Rain tapped against the window while the kettle hummed beside me. I finished the work sooner than expected, then enjoyed an uninterrupted evening with my family.",
-        vocab: [["spend a quiet hour", "조용히 한 시간을 보내다"], ["the deadline was close", "마감이 임박했다"], ["check the router", "공유기를 확인하다"], ["tap against the window", "창문을 톡톡 두드리다"], ["sooner than expected", "예상보다 빨리"]]
+        title: "딸의 발가락 부상으로 바뀐 일상",
+        intro: "집에서 오빠와 놀던 딸이 발가락을 다쳐 3주간 치료를 받게 된 뒤, 등교와 출근으로 바빠진 일상과 아이들을 돌보는 행복을 이야기해 보세요. 특정 실제 시험문제가 아닌 OPIc AL 연습 예시입니다.",
+        questions: ["Tell me about a time when your child got injured at home. What happened, and how did it affect your daily routine?"],
+        idea: "집에서 다친 상황과 3주간의 치료를 설명하고, 매일 아침 딸을 등교시킨 뒤 출근하느라 정신없었던 일상을 말합니다. 바빴지만 아이를 돌볼 수 있어 감사했고, 아이들을 키우는 일이 행복하다는 느낌으로 마무리합니다.",
+        answer: "I remember a hectic few weeks when my daughter broke a toe at home while playing with her older brother. The doctor said she needed treatment for about three weeks. My mornings suddenly became a race: I helped her get ready, drove her to school, and then rushed to work. I had to watch the clock, and every day felt busy. Still, I was glad I could take care of her. The extra trips were tiring, but seeing my children safe and happy reminded me that raising them is one of the happiest parts of my life.",
+        vocab: [["break a toe", "발가락이 부러지다"], ["need treatment for three weeks", "3주간 치료가 필요하다"], ["my mornings became a race", "아침마다 정신없이 바빠졌다"], ["rush to work", "급히 출근하다"], ["one of the happiest parts of my life", "내 삶에서 가장 행복한 부분 중 하나"]]
       },
       life: {
         title: "마트에서 파스타 재료 찾기",
