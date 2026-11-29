@@ -555,6 +555,24 @@
         vocab: [["package was delivered", "택배가 배달되다"], ["access code", "출입·이용 비밀번호"], ["by the side entrance", "옆 출입구 옆에"]]
       }
     },
+    "2026-11-30": {
+      current: {
+        title: "집에서 보내는 조용한 저녁 시간",
+        intro: "집에서 저녁 시간을 보내는 평소 습관과, 예상 밖의 작은 문제를 해결한 경험을 이야기해 보세요. 특정 실제 시험문제가 아닌 OPIc AL 연습 예시입니다.",
+        questions: ["Describe how you usually spend a quiet evening at home. Tell me about a time when something unexpected changed your routine."],
+        idea: "평소 저녁 습관과 장소를 소개하고, 계획에 생긴 문제와 감정·대응을 설명하세요. 집 안의 소리나 풍경을 묘사하고, 뜻밖의 결과로 마무리합니다.",
+        answer: "On most weekdays, I spend a quiet hour at home after dinner. I usually make tea, then sit by the living-room window and read or listen to music. Last week, I had planned to finish a report, but the internet suddenly stopped working. I felt frustrated because the deadline was close. After checking the router, I moved to the kitchen, where my phone still had a signal, and downloaded the file. Rain tapped against the window while the kettle hummed beside me. I finished the work sooner than expected, then enjoyed an uninterrupted evening with my family.",
+        vocab: [["spend a quiet hour", "조용히 한 시간을 보내다"], ["the deadline was close", "마감이 임박했다"], ["check the router", "공유기를 확인하다"], ["tap against the window", "창문을 톡톡 두드리다"], ["sooner than expected", "예상보다 빨리"]]
+      },
+      life: {
+        title: "마트에서 파스타 재료 찾기",
+        intro: "마트에서 파스타 재료가 있는 통로를 묻고 대체 상품을 확인하는 쉬운 생활 영어 대화입니다.",
+        questions: ["Ask a store worker where to find pasta and check whether they have whole-wheat pasta."],
+        idea: "파스타가 있는 곳을 물어본 뒤 원하는 종류가 있는지 확인하고, 없을 때 다른 선택지를 물어봅니다.",
+        answer: "A: Excuse me, where can I find pasta?\nB: It's in aisle five, next to the sauces.\nA: Thanks. Do you have whole-wheat pasta?\nB: Yes, it's on the top shelf.\nA: I can't quite reach it. Could you help me?\nB: Of course. Here you go.\nA: Great. Is this brand good?\nB: Yes, it cooks in about ten minutes.\nA: Perfect. I'll take one box.\nB: You can check out at the front.",
+        vocab: [["aisle five", "5번 통로"], ["whole-wheat pasta", "통밀 파스타"], ["check out", "계산하다"]]
+      }
+    },
     "2026-11-29": {
       current: {
         title: "교통 문제로 약속에 늦을 뻔한 경험",
@@ -596,7 +614,7 @@
       box.className = "callout";
       stockCallout.before(box);
     }
-    box.innerHTML = '<strong>주식 전망 · 2026-11-29 (최신 거래일: 11-27)</strong><p><b>국내 · “강세장은 비관 속에서 태어난다” · 연합뉴스 · 2026-11-28</b><br>전망 한 줄: 코스피가 11월 27일 4.34% 급등한 것은 확인된 사실이지만, 연합뉴스가 전한 증권가 분석도 변동성·수급 불확실성을 짚습니다. 다음 주에는 상승세 지속 여부와 외국인 수급을 확인할 필요가 있습니다. <a href="https://www.yna.co.kr/view/AKR20261127065700980" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><p><b>해외 · “How major US stock indexes fared Friday 11/27/2026” · AP · 2026-11-27</b><br>전망 한 줄: S&amp;P 500이 11월 27일 1.6% 상승하고 주간 5.6% 오른 것은 확인된 사실입니다. 다만 급등이 추세로 이어질지는 불확실하며, 최근 기술주 변동성과 향후 경제지표를 살펴볼 필요가 있습니다. <a href="https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><small>확인된 사실과 전망을 구분한 요약이며 매매 추천이 아닙니다.</small>';
+    box.innerHTML = '<strong>주식 전망 · 2026-11-30 (최신 거래일: 11-27)</strong><p><b>국내 · “12월 주식시장 전망과 전략: 지수의 바닥과 주도주의 변화” · 하나증권 · 2026-11-30</b><br>전망 한 줄: 보고서는 급락에 따른 추가 하락 위험이 제한적일 수 있고 단기 반등은 낙폭과대주가 이끌 가능성을 제시하지만, 이는 분석가 전망입니다. <a href="https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/11/29/Daily_261130_Final.pdf" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><p><b>해외 · “이번 주(11월 30일~12월 4일) 프리뷰: 고용지표와 엔비디아 청문회, 증시 반등 지속 여부” · 하나증권 HANA US Weekly · 2026-11-30</b><br>전망 한 줄: 고용이 완만히 둔화하면 반등이 이어질 수 있으나, 강한 고용·임금이나 엔비디아 청문회발 규제 우려는 기술주 변동성을 키울 수 있다는 전망입니다. <a href="https://file.hanaw.com/download/research/FileServer/WEB/global/industry/2026/11/29/USweekly_1130_FF.pdf" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><small>확인된 사실과 분석가 전망을 구분한 요약이며 매매 추천이 아닙니다.</small>';
   }
 
   if (!document.getElementById("opic-questions")) return;
