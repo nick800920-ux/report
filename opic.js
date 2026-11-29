@@ -565,12 +565,12 @@
         vocab: [["break a toe", "발가락이 부러지다"], ["need treatment for three weeks", "3주간 치료가 필요하다"], ["my mornings became a race", "아침마다 정신없이 바빠졌다"], ["rush to work", "급히 출근하다"], ["one of the happiest parts of my life", "내 삶에서 가장 행복한 부분 중 하나"]]
       },
       life: {
-        title: "마트에서 파스타 재료 찾기",
-        intro: "마트에서 파스타 재료가 있는 통로를 묻고 대체 상품을 확인하는 쉬운 생활 영어 대화입니다.",
-        questions: ["Ask a store worker where to find pasta and check whether they have whole-wheat pasta."],
-        idea: "파스타가 있는 곳을 물어본 뒤 원하는 종류가 있는지 확인하고, 없을 때 다른 선택지를 물어봅니다.",
-        answer: "A: Excuse me, where can I find pasta?\nB: It's in aisle five, next to the sauces.\nA: Thanks. Do you have whole-wheat pasta?\nB: Yes, it's on the top shelf.\nA: I can't quite reach it. Could you help me?\nB: Of course. Here you go.\nA: Great. Is this brand good?\nB: Yes, it cooks in about ten minutes.\nA: Perfect. I'll take one box.\nB: You can check out at the front.",
-        vocab: [["aisle five", "5번 통로"], ["whole-wheat pasta", "통밀 파스타"], ["check out", "계산하다"]]
+        title: "밀라노 공항 입국심사",
+        intro: "이탈리아 가족여행을 위해 밀라노 공항에 도착해 입국심사관의 질문에 답하는 상황입니다.",
+        questions: ["You arrive at Milan airport. Answer the immigration officer's questions about your trip, length of stay, hotel, and return ticket."],
+        idea: "방문 목적과 체류 기간을 짧고 또렷하게 답하고, 오늘 묵을 호텔과 귀국 항공권을 준비했다고 말합니다.",
+        answer: "Officer: Good morning. May I see your passport?\nTraveler: Of course. Here you are.\nOfficer: What is the purpose of your visit?\nTraveler: We're here on a family vacation in Italy.\nOfficer: How long will you stay?\nTraveler: Nine days. We'll visit Milan, Venice, Florence, and Rome.\nOfficer: Where will you stay tonight?\nTraveler: At a hotel near Milano Centrale.\nOfficer: Do you have a return ticket?\nTraveler: Yes, here it is. Thank you.",
+        vocab: [["the purpose of your visit", "방문 목적"], ["family vacation", "가족여행"], ["return ticket", "귀국 항공권"]]
       }
     },
     "2026-11-29": {
