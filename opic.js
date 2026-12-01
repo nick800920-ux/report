@@ -205,6 +205,25 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-01": JSON.parse(JSON.stringify(daily)),
+    "2026-12-02": {
+      current: {
+        title: "도서관 독서 모임 예약 변경 전화",
+        intro: "독서 모임에 참석하지 못하게 되어 도서관에 전화하는 역할극입니다. 실제 출제문제가 아닌 AL 연습 예시입니다.",
+        questions: ["You registered for a reading group at your library, but you cannot attend. Call the librarian, explain the problem, and suggest two alternatives."],
+        idea: "전화로 예약 정보를 밝히고 일정 충돌을 설명한 뒤, 다른 날짜로 변경하거나 온라인으로 참여할 수 있는지 물어봅니다.",
+        answer: "Hello, I'm calling about the reading group I signed up for this Saturday. Unfortunately, my daughter's school has scheduled an event that morning, so I won't be able to attend. I'd been looking forward to the discussion, and I'm disappointed to miss it. Could I move my reservation to next week's session? If that's full, would joining online be possible? Please let me know which option works. Thanks for your help.",
+        vocab: [["sign up for", "~에 신청하다"], ["look forward to", "~을 기대하다"], ["move my reservation", "예약을 변경하다"], ["join online", "온라인으로 참여하다"]]
+      },
+      life: {
+        title: "이탈리아 호텔에서 체크인하기",
+        intro: "이탈리아 가족여행 중 호텔에서 예약과 조식 시간을 확인하는 연습 대화입니다. 시간은 예시입니다.",
+        questions: ["Check in at your hotel and ask about breakfast."],
+        idea: "예약자 이름과 여권을 제시하고 조식 시간과 짐 보관 가능 여부를 확인합니다.",
+        answer: "Guest: Hello, I have a reservation under Choi.\nReceptionist: Welcome. May I see your passports?\nGuest: Of course. Here they are.\nReceptionist: Thank you. Your room is ready.\nGuest: Is breakfast included?\nReceptionist: Yes, it's served from seven to ten.\nGuest: Can we leave our bags here after checkout?\nReceptionist: Certainly. We can keep them at reception.\nGuest: That's great. Thank you for your help.\nReceptionist: You're welcome. Enjoy your stay!",
+        vocab: [["a reservation under Choi", "최 씨 이름으로 한 예약"], ["Is breakfast included?", "조식이 포함되어 있나요?"], ["leave our bags here", "여기에 짐을 맡기다"]]
+      }
+    },
     "2026-11-03": {current: topics[5], life: everydayTopics[5]},
     "2026-11-04": {current: topics[6], life: everydayTopics[6]},
     "2026-11-05": {current: topics[0], life: everydayTopics[0]},
@@ -614,7 +633,7 @@
       box.className = "callout";
       stockCallout.before(box);
     }
-    box.innerHTML = '<strong>주식 전망 · 2026-11-30 (최신 거래일: 11-27)</strong><p><b>국내 · “12월 주식시장 전망과 전략: 지수의 바닥과 주도주의 변화” · 하나증권 · 2026-11-30</b><br>전망 한 줄: 보고서는 급락에 따른 추가 하락 위험이 제한적일 수 있고 단기 반등은 낙폭과대주가 이끌 가능성을 제시하지만, 이는 분석가 전망입니다. <a href="https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/11/29/Daily_261130_Final.pdf" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><p><b>해외 · “이번 주(11월 30일~12월 4일) 프리뷰: 고용지표와 엔비디아 청문회, 증시 반등 지속 여부” · 하나증권 HANA US Weekly · 2026-11-30</b><br>전망 한 줄: 고용이 완만히 둔화하면 반등이 이어질 수 있으나, 강한 고용·임금이나 엔비디아 청문회발 규제 우려는 기술주 변동성을 키울 수 있다는 전망입니다. <a href="https://file.hanaw.com/download/research/FileServer/WEB/global/industry/2026/11/29/USweekly_1130_FF.pdf" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><small>확인된 사실과 분석가 전망을 구분한 요약이며 매매 추천이 아닙니다.</small>';
+    box.innerHTML = '<strong>주식 전망 · 2026-12-02 갱신</strong><p><b>국내 · 코스닥 시대가 온다 · 하나증권 · 2026-12-01</b><br>전망: 정책 변화와 장기금리 안정이 뒷받침되면 코스닥이 코스피와의 수익률 격차를 좁힐 수 있다는 분석입니다. <a href="https://file.hanaw.com/download/research/FileServer/WEB/strategy/market_conditions/2026/11/30/DIN_261201.pdf" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><p><b>해외 · Wall St futures gain as AI stocks extend recovery · Reuters / Investing.com · 2026-12-01</b><br>전망 요약: 기술주 반등의 지속 여부는 고용지표와 연준 금리 경로, AI 업종 규제 불확실성에 좌우될 수 있습니다. <a href="https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856" target="_blank" rel="noopener noreferrer">원문 ↗</a></p><small>발행일을 확인한 자료의 전망 요약이며, 확정된 미래 사실이나 매매 추천이 아닙니다.</small>';
   }
 
   if (!document.getElementById("opic-questions")) return;
