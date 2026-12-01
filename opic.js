@@ -622,7 +622,7 @@
     if (date) date.textContent = dateForDay(today);
   }
   const homeSummary = document.querySelector("#opic .panel p:last-of-type");
-  if (homeSummary) homeSummary.textContent = "AL은 OPIc 질문·답변, 쉬운 회화는 8~10줄 일상 영어 대화와 핵심 표현을 연습합니다. 기사 링크는 AL 주제에만 있습니다.";
+  if (homeSummary) homeSummary.textContent = "AL은 OPIc 질문·답변과 고득점 전략, 쉬운 회화는 8~10줄 이탈리아 여행 영어 대화와 핵심 표현을 연습합니다. 질문·답변을 음성으로 들을 수 있습니다.";
 
   const stockCallout = document.querySelector("#ideas .callout");
   if (stockCallout) {
@@ -669,22 +669,6 @@
     const vocab = document.getElementById(prefix + "-vocab");
     vocab.replaceChildren();
     topic.vocab.slice(0, prefix === "opic" ? 7 : 3).forEach(([word, meaning]) => addItem(vocab, word, meaning));
-    const links = document.getElementById(prefix + "-links");
-    links.replaceChildren();
-    if (prefix === "opic-life") {
-      setText(prefix + "-link-note", "");
-    } else if (topic.links) {
-      topic.links.forEach(([label, url, note]) => addItem(links, label, note, url));
-      setText(prefix + "-link-note", "원문 기사 링크 · 발행일 확인");
-    } else if (topic.query) {
-      const query = encodeURIComponent(topic.query);
-      addItem(links, "Google News 관련 기사 검색", "최신 기사 목록에서 발행일 확인", "https://news.google.com/search?q=" + query + "&hl=en-US&gl=US&ceid=US:en");
-      addItem(links, "Reuters 관련 기사 검색", "Google에서 Reuters 보도 찾기", "https://www.google.com/search?q=" + encodeURIComponent("site:reuters.com " + topic.query));
-      addItem(links, "BBC 관련 기사 검색", "Google에서 BBC 보도 찾기", "https://www.google.com/search?q=" + encodeURIComponent("site:bbc.com/news " + topic.query));
-      setText(prefix + "-link-note", "검색 링크는 기사 자체가 아닙니다. 검색 결과의 출처·발행일을 확인하세요.");
-    } else {
-      setText(prefix + "-link-note", "");
-    }
   }
   function render() {
     setText("opic-date", dateForDay(selectedDay) + (selectedDay === today ? " · 오늘" : ""));
