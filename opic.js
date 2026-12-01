@@ -622,7 +622,7 @@
     if (date) date.textContent = dateForDay(today);
   }
   const homeSummary = document.querySelector("#opic .panel p:last-of-type");
-  if (homeSummary) homeSummary.textContent = "AL은 OPIc 질문·답변과 고득점 전략, 쉬운 회화는 8~10줄 이탈리아 여행 영어 대화와 핵심 표현을 연습합니다. 질문·답변을 음성으로 들을 수 있습니다.";
+  if (homeSummary) homeSummary.textContent = "OPIc AL 질문·답변과 고득점 전략, 핵심 표현을 연습합니다. 질문·답변을 음성으로 들을 수 있습니다.";
 
   const stockCallout = document.querySelector("#ideas .callout");
   if (stockCallout) {
@@ -673,7 +673,6 @@
   function render() {
     setText("opic-date", dateForDay(selectedDay) + (selectedDay === today ? " · 오늘" : ""));
     renderTopic("opic", topicForDay(selectedDay));
-    renderTopic("opic-life", everydayForDay(selectedDay));
     const earliestSavedDay = Math.round((Date.UTC(2026, 10, 3) - Date.UTC(2026, 9, 22)) / 86400000);
     const prev = document.getElementById("opic-prev");
     const next = document.getElementById("opic-next");

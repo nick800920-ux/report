@@ -10,14 +10,14 @@
     *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.65}a{color:var(--teal)}button{font:inherit}.wrap{max-width:980px;margin:auto;padding:0 20px}.top{background:var(--navy);color:white}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:58px}.top a{color:white;text-decoration:none;font-weight:800}.top span{color:#f2bb68}.hero{background:linear-gradient(130deg,#102b44,#176d72);color:white;padding:52px 0 48px}.eyebrow{color:#9fe1dc;font-size:12px;letter-spacing:.13em;font-weight:850}.hero h1{font-size:clamp(32px,6vw,52px);line-height:1.2;letter-spacing:-.05em;margin:12px 0}.hero p{max-width:720px;margin:0;color:#d3e7eb}.daybar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:24px 0}.daybar strong{font-size:16px;margin-right:auto}.daybar button{border:1px solid #cbdcda;border-radius:9px;background:white;padding:8px 12px;cursor:pointer;color:var(--ink)}.daybar button:hover{background:#e7f3f1}.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px}.card h2{font-size:22px;line-height:1.35;margin:0 0 12px;letter-spacing:-.035em}.card h3{font-size:16px;margin:20px 0 8px}.card p{margin:0 0 12px}.intro{font-size:15px}.questions{padding-left:22px;margin:0}.questions li{padding:8px 0;font-weight:700}.answer{font-size:17px;line-height:1.85;border-left:4px solid var(--teal);padding:4px 0 4px 18px;margin:0}.vocab{list-style:none;padding:0;margin:0}.vocab li{border-bottom:1px solid var(--line);padding:9px 0}.vocab li:last-child{border:0}.vocab strong{display:block;color:var(--navy)}.links{list-style:none;padding:0;margin:0}.links li{padding:11px 0;border-bottom:1px solid var(--line)}.links li:last-child{border:0}.links a{font-weight:800;text-decoration:none}.links small{display:block;color:var(--muted);margin-top:3px}.note{font-size:12px;color:var(--muted)}.pill{display:inline-block;background:#e4f2ed;color:#086e68;font-size:11px;font-weight:850;border-radius:99px;padding:5px 10px;margin-bottom:12px}.pill.easy{background:#fff0d7;color:#805522}.topic-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:35px 0 12px}.topic-head h2{font-size:25px;letter-spacing:-.04em;margin:0}.topic-head a{font-size:13px;font-weight:800}.footer{font-size:12px;color:var(--muted);padding:14px 0 32px}@media(max-width:720px){.grid{grid-template-columns:1fr}.hero{padding:38px 0}.card{padding:19px}.daybar strong{width:100%}.topic-head{display:block}.topic-head a{display:inline-block;margin-top:8px}}
   </style>
   <script defer src="opic.js"></script>
-  <script defer src="opic-speech.js?v=20261202"></script>
+  <script defer src="opic-speech.js?v=20261202b"></script>
 </head>
 <body>
   <div class="top"><div class="wrap"><a href="index.html">MORNING<span>.</span>BRIEF</a><a href="index.html">홈페이지로 ↗</a></div></div>
-  <header class="hero"><div class="wrap"><div class="eyebrow">DAILY SPEAKING PRACTICE</div><h1>오늘의 오픽 · 영어 회화</h1><p>① AL 목표의 OPIc 실전 주제와 ② 쉬운 일상 영어 대화를 매일 연습하세요.</p></div></header>
+  <header class="hero"><div class="wrap"><div class="eyebrow">DAILY SPEAKING PRACTICE</div><h1>오늘의 오픽</h1><p>AL 목표의 OPIc 실전 질문·답변과 고득점 전략을 매일 연습하세요.</p></div></header>
   <main class="wrap">
     <div class="daybar"><strong id="opic-date">날짜 확인 중</strong><button id="opic-prev" type="button">← 어제</button><button id="opic-today" type="button">오늘</button><button id="opic-next" type="button">내일 →</button></div>
-    <div class="topic-head"><h2>① OPIc AL 실전 주제</h2></div>
+    <div class="topic-head"><h2>OPIc AL 실전 주제</h2></div>
     <section class="card"><span class="pill">오늘의 AL 연습 주제</span><h2 id="opic-title">불러오는 중…</h2><p class="intro" id="opic-intro"></p></section>
     <div class="grid"><div>
       <section class="card"><h2>오픽 질문 연습</h2><ol class="questions" id="opic-questions"></ol></section>
@@ -45,16 +45,7 @@
       <ul><li>질문의 요구 사항을 모두 답했는가?</li><li>구체적인 경험·이유가 있고 문장들이 연결되는가?</li><li>시제가 상황에 맞으며, 듣는 사람이 내용을 이해할 수 있는가?</li></ul>
       <p class="note"><strong>60~80단어는 이 페이지의 짧은 연습 분량일 뿐, 공식 AL 기준이 아닙니다.</strong> 실제 답변에서는 질문에 필요한 설명을 충분히 하고, 여러 주제에서 안정적으로 말하는 연습을 하세요. ACTFL의 AL 설명은 주요 시제의 서술·묘사, 문단 단위 연결, 예상치 못한 상황 대처를 포함합니다. <a href="https://www.actfl.org/uploads/files/general/Resources-Publications/ACTFL_Proficiency_Guidelines_2024.pdf#page=20" target="_blank" rel="noopener noreferrer">공식 평가 기준 참고 ↗</a></p>
     </section>
-    <div class="topic-head"><h2>② 쉬운 영어 일상 회화</h2></div>
-    <section class="card"><span class="pill easy">영어 회화 연습</span><h2 id="opic-life-title">불러오는 중…</h2><p class="intro" id="opic-life-intro"></p><p class="note">아래는 쉬운 문장으로 구성한 8~10줄 일상 대화입니다. 소리 내어 역할을 바꿔 연습해 보세요.</p></section>
-    <div class="grid"><div>
-      <section class="card"><h2>대화 상황</h2><ol class="questions" id="opic-life-questions"></ol></section>
-      <section class="card"><h2>영어 대화 예시</h2><blockquote class="answer" id="opic-life-answer" style="white-space:pre-line"></blockquote></section>
-    </div><div>
-      <section class="card"><h2>답변 아이디어</h2><p id="opic-life-idea"></p></section>
-      <section class="card"><h2>필요 어휘·표현</h2><ul class="vocab" id="opic-life-vocab"></ul></section>
-    </div></div>
-    <p class="note">두 주제 모두 한국시간 날짜에 맞춰 표시되며 오전 6시 자동 점검 대상입니다. 영어 답변은 연습용 예시이며, 고득점 전략은 공통 연습 가이드입니다.</p>
+    <p class="note">한국시간 날짜에 맞춰 표시되며 오전 6시 자동 점검 대상입니다. 영어 답변은 연습용 예시이며, 고득점 전략은 공통 연습 가이드입니다.</p>
   </main>
   <footer class="wrap footer">Morning Brief · OPIc speaking practice</footer>
 </body>

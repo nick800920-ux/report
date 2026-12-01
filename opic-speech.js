@@ -8,7 +8,7 @@
   panel.innerHTML = `<h2>🔊 영어 음성 듣기</h2>
     <div class="speech-options"><label>속도 <select id="speech-rate"><option value="0.7">0.7배 · 천천히</option><option value="0.85" selected>0.85배 · 연습용</option><option value="1">1배 · 보통</option><option value="1.2">1.2배 · 빠르게</option></select></label>
     <label>목소리 <select id="speech-voice"><option value="">기본 영어 음성</option></select></label></div>
-    <div class="speech-actions"><button type="button" data-read="opic-questions">▶ 질문 듣기</button><button type="button" data-read="opic-answer">▶ 답변 듣기</button><button type="button" data-read="opic-life-answer">▶ 영어회화 듣기</button><button type="button" id="speech-stop">■ 정지</button></div>
+    <div class="speech-actions"><button type="button" data-read="opic-questions">▶ 질문 듣기</button><button type="button" data-read="opic-answer">▶ 답변 듣기</button><button type="button" id="speech-stop">■ 정지</button></div>
     <p id="speech-status" role="status" aria-live="polite">듣고 싶은 항목을 누르세요. 현재 선택한 날짜의 내용을 읽습니다.</p>
     <p class="note">휴대폰·브라우저의 영어 읽기 기능을 사용합니다. 음성이 안 나오면 Chrome 또는 Safari에서 열고 미디어 음량과 영어 음성 설정을 확인해 주세요. 속도·목소리를 바꾸면 정지되므로 다시 듣기를 누르세요.</p>`;
   bar.after(panel);
