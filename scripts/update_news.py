@@ -26,6 +26,7 @@ BASE = "https://news.google.com/rss"
 FEEDS = {
     "top_world_markets": ("뉴욕 증시", 20),
     "top_world_macro": ("국제 유가", 20),
+    "top_world_events": ("미국 중국 관세", 20),
     "top_property": ("서울 아파트", 20),
     "it": ("AI 기술", 8),
     "sds": ("삼성SDS", 8),
@@ -33,7 +34,7 @@ FEEDS = {
     "realestate_market": ("서울 아파트", 5),
     "realestate_presale": ("서울 경기 아파트 청약 입주자모집공고", 5),
     "samsung_baseball": ("삼성 라이온즈 경기 결과 OR 삼성 라이온즈 경기 일정 OR 삼성 라이온즈 구단 소식", 6),
-    "science_tech": ("AI 연구", 20),
+    "science_tech": ("우주 연구 OR 신소재 연구 OR 로봇 기술 OR 생명과학 발견 OR AI 연구", 20),
     "italy_travel": ("이탈리아 여행 OR 로마 여행 OR 베네치아 관광 OR 피렌체 박물관 OR 밀라노 관광", 12),
 }
 
@@ -46,7 +47,7 @@ DOMESTIC_POLITICS_TERMS = (
 REALESTATE_MARKET_TERMS = ("서울", "경기", "수도권", "아파트", "오피스텔", "주택", "집값", "실거래", "전세", "월세")
 REALESTATE_SPAM_TERMS = ("카지노", "도박", "베팅", "슬롯머신", "토토", "트럼프", "재테크 서적", "투자 공부", "쥐 민원", "정전", "화재", "사고")
 TRUSTED_NEWS_SOURCES = {
-    "연합뉴스", "연합뉴스tv", "연합인포맥스", "뉴스1", "newsis.com",
+    "연합뉴스", "연합뉴스tv", "연합인포맥스", "뉴스1", "newsis.com", "bbc", "bbc news 코리아", "reuters",
     "kbs 뉴스", "mbc 뉴스", "ytn", "한국경제", "매일경제", "서울경제",
     "서울경제tv", "한국일보", "한겨레", "경향신문", "서울신문",
     "아시아경제", "머니투데이", "헤럴드경제", "뉴스핌", "chosunbiz",
@@ -311,6 +312,9 @@ def build() -> dict:
         try:
             if name in ("top_world_markets", "top_world_macro"):
                 result = parse_feed(get_xml(feed_url(query)), now, limit, max_age_hours=96, fresh_hours=72)
+            elif name == "top_world_events":
+                result = parse_feed(get_xml(feed_url(query)), now, 40)
+                result["items"] = unique_headlines([item for item in result["items"] if trusted(item) and not any(term in item["title"] for term in DOMESTIC_POLITICS_TERMS + ("[기고]", "[사설]", "추천 종목"))], 5)
             elif name == "it":
                 result = parse_feed(get_xml(feed_url(query)), now, 30)
                 tech_terms = ("AI", "인공지능", "클라우드", "반도체", "데이터센터", "보안")
@@ -352,26 +356,30 @@ def build() -> dict:
             sections[name] = {"items": [], "window": "가져오기 실패", "feed_url": feed_url(query)}
     world_markets = sections.pop("top_world_markets")
     world_macro = sections.pop("top_world_macro")
+    world_events = sections.pop("top_world_events")
     property_feed = sections.pop("top_property")
     add_current_sds_event(sections["sds"], now)
     add_recent_sds_official(sections["sds"], now)
     add_recent_science_official(sections["science_tech"], now)
     add_recent_baseball_official(sections["samsung_baseball"], now)
     top_items = select_top_items([world_markets, world_macro], property_feed)
+    # Keep international events alongside economic and property headlines.
+    events = [{**item, "category": "세계 주요 뉴스"} for item in world_events["items"][:3]]
+    top_items = unique_headlines(events + top_items, 12)
     sections["top"] = {
         "items": top_items,
         "window": "최근 36시간" if all(
             datetime.fromisoformat(item["published_at"]) >= now - timedelta(hours=36)
             for item in top_items
         ) else "최근 72시간",
-        "feed_urls": [feed["feed_url"] for feed in (world_markets, world_macro, property_feed)],
+        "feed_urls": [feed["feed_url"] for feed in (world_events, world_markets, world_macro, property_feed)],
     }
     if not any(section["items"] for section in sections.values()):
         raise RuntimeError("All news feeds failed or contained no recent items: " + "; ".join(errors))
     return {
         "generated_at": now.isoformat(timespec="seconds"),
         "timezone": "Asia/Seoul",
-        "method": "Google News RSS 세계 경제·부동산 헤드라인 수집; 국내 정치 키워드 제외; 순서는 피드 제공 순서이며 독자적 중요도 평가가 아님",
+        "method": "Google News RSS 국제 이슈·세계 경제·부동산 헤드라인 수집; 국내 정치 키워드 제외; 중복 제거 후 최근 발행순이며 독자적 중요도 평가가 아님",
         "sections": sections,
         "errors": errors,
     }

@@ -1,51 +1,57 @@
 {
-  "generated_at": "2026-11-02T08:53:47+09:00",
+  "generated_at": "2026-12-02T07:15:44+09:00",
   "timezone": "Asia/Seoul",
-  "method": "Google News RSS 세계 경제·부동산 헤드라인 수집; 국내 정치 키워드 제외; 순서는 피드 제공 순서이며 독자적 중요도 평가가 아님",
+  "method": "Google News RSS 국제 이슈·세계 경제·부동산 헤드라인 수집; 국내 정치 키워드 제외; 중복 제거 후 최근 발행순이며 독자적 중요도 평가가 아님",
   "sections": {
     "it": {
       "items": [
         {
-          "title": "국립현대미술관, AI와 예술의 관계 모색하는 국제심포지엄",
+          "title": "샘 올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
           "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYzVnZWhSSDFVX0ozWUFpa0F0VVpUeGJlX3J4dC1ZSTVMUkdnOG5Vb2xiT19sTWdRd01fY0tDN1V3Uk91LVhVQVdzM1E0NWpCY0NHT0ZyT3Q3cUHSAWBBVV95cUxNX2ctdUJJcklNRTk1czJTNFlQbWJOazByRURQVTJ6ZWdRZjhyNFNsYkVJNWttTmtmendkeDRKT0pYRjlZZndKeEdMYzkwWDNQVGMtc3FGQUlfaXpmYzdHR2E?oc=5",
-          "published_at": "2026-11-02T08:11:27+09:00"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tV3R5N0FjTVd0T05TNk9kc3BSenRwQkNNZU5BMjhzV0p0NmVidnFLR0lBR0RZZE9ob3hib3RPUXQ0ZGQ1UnpOdHAtelkzTGZBQXdnUHFEdWhiR0XSAWBBVV95cUxQMUZXSERwbXVDX0NmTEp0VDRPcGFWRTJvd2JqTWFBckl2SmM4WkpSenc1c09WWjVSN29kWFdBT0x4aFFlVW5iM09nNWdCSHE1d3JVWURabkUyeVBhbFlnYnU?oc=5",
+          "published_at": "2026-12-02T05:05:43+09:00"
         },
         {
-          "title": "방송가 파고든 AI, 일자리 감소·저작권 침해 우려도…공존 해법은",
-          "source": "뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2b3JzTm1iWmVuNXBicWd6R3hvVkhFLUIwc2VUbXZuUnIzVlU4dmRsT3M3OHR2TUxsb3NJYzVBNU5kTURTenA4NkJRX2txV1AtQzBjWVc0dHJzNktqemE4TQ?oc=5",
-          "published_at": "2026-11-02T07:00:00+09:00"
+          "title": "샘 올트먼 \"2027년 AI 르네상스 온다…지금과 다른 세상 열릴 것\"",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QSlJ6LVZyVWszcUlZNXVZVGxJUEZROWp6aWFCY3lVTE9aTC1lb2tTaHRfelcyVGUxamhLYjZKZFhOTWNrZ1lXTmxoOUlTVkRKczZobHFn?oc=5",
+          "published_at": "2026-12-02T04:53:04+09:00"
         },
         {
-          "title": "에이전틱 AI 시대, 주목받는 ‘책상 옆 AI 어플라이언스’",
-          "source": "IT조선",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbmJsVzY3Z2RwSEZDaGk2SDJGZnU2c0dJdXNLNWJ3SzlRaUJCTjExeXV4MFlDQm1pa05iTEtNenIxNU5abDc4MjNvTHR1T3p2SDhQUVR4bUVTM2ROZkpCZ3pja2FYMEs4bDlmLVBwal_SAXRBVV95cUxNMHR4MzVBQlZhZ1pfT0NVbDRQWl9lVkgydTZ5NUhGRmw1Zno0SnFpbUVjX3FINklvLUZKcTVZYWF3aDk4dDRreFBHbW1CTnpYM1FiSGxlZzhBVldwV3NDNXl4YXJCYXhBNmRmNTBaTGszX0wtMA?oc=5",
-          "published_at": "2026-11-02T06:20:00+09:00"
+          "title": "KAIST GCC, 피지컬 AI·첨단제조 글로벌 기술협력 확대…초격차 스타트업 해외 진출 지원",
+          "source": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zS1RmTkhIUzJUYWFjWWpFaXJScnVaWHFWbnE0MEhadWgzLVVaQzl3TVV0T21mUTNEX2tRUkl4R0JUTUNaZXpFODdUWnZudw?oc=5",
+          "published_at": "2026-12-01T20:46:26+09:00"
         },
         {
-          "title": "\"AI 시대 선점\"…화성특례시 MARS 2026 내일 개막",
-          "source": "연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41VWhvYkFtaHJLNndwWFkzd3ZaRDZvNVhKX01wenJwS3huZExfclFjTjFrdi05UkVBN0gwQl9STFdfY05ub2h6OGxDWGtfUjBrNXdObDVrelFNVlhUd3ZLSVMzSC1XTUk?oc=5",
-          "published_at": "2026-11-02T05:52:00+09:00"
+          "title": "하정우 부위원장 \"AI 시대 청년 취업난, 산업 현장서 해법 찾겠다\"",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PclpCb3I0WDd4TDktR2hOZktnRWpWcVR5b3V3M1FWZG52cUltSlQwUTVOZTEyVFU3bUdrY08xUTJIOWFvWGRUVmtwYnU1M0tEb2x3bzR3?oc=5",
+          "published_at": "2026-12-01T17:17:38+09:00"
         },
         {
-          "title": "'밤샘 작업 시켰는데...일 안하고 잠든 AI'…\"인간 실수를 따라간다\" - 머니투데이",
+          "title": "조달청, 내년부터 AI 기술 제품 '공공조달시장' 진입 쉬워진다",
           "source": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tSWtDNW56bjdRQ3lkUHNPa3NKb1ZjUGR4YUw1YzAxXzNaTUU2UjFNRkVuVUZObURPaDhaTm9ZRTlZcjRWU21tTU1zM0Z3NHVUaUoyZElWRGYwdEN4ZHZYRHhZY3l1LXJQamxfUNIBckFVX3lxTE1NQ2Zkcm9PM3NoTGcxbkdyTXROM2dJc3RWSHBXOFNYX3R4VU5Vd1NzSHJyZ29UT1RTbTdxdzEyMnlHTWtCNUkxTXJLRWtmRC1hSTJlcl9EaE5oMS1kSzJEelExenh6SmFCZUJsRk05VmY0Zw?oc=5",
-          "published_at": "2026-11-02T05:30:00+09:00"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQllzcFpRN2JsRXRMdDBnOEtfQnB0YVF5S3NCeGduYkt0Z0VjYU9QazVwUlcxUGg4LXo2VWkzVHJzRVBBQVlDalFKVkE4QWNxYWNLOFJvbWhTYkdWMHJjSnFKc2tTVTNqT0ZfVl9fVdIBb0FVX3lxTE9vQllzcFpRN2JsRXRMdDBnOEtfQnB0YVF5S3NCeGduYkt0Z0VjYU9QazVwUlcxUGg4LXo2VWkzVHJzRVBBQVlDalFKVkE4QWNxYWNLOFJvbWhTYkdWMHJjSnFKc2tTVTNqT0ZfVl9fVQ?oc=5",
+          "published_at": "2026-12-01T15:26:40+09:00"
         },
         {
-          "title": "거짓말 걸러내는 AI 나왔다… UNIST, 심리 추론 기술 '마르보' 개발",
-          "source": "아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUbGJteDd5VndmMnBGcWlGSExOLU4yR2VfVkVSc1oyZVNZaHZ1d0hkUzl0Y0tXWkdQS21GbUVVYWJydmVhXzlpVE5Ec083TDRycVJJZnBhWVdJeE9LZlgxSVBB?oc=5",
-          "published_at": "2026-11-01T19:56:33+09:00"
-        },
-        {
-          "title": "\"매번 동의\" vs \"고지 후 거부\"…AI 시대 개인정보 활용 어떻게(종합)",
+          "title": "국내 게임 종사자 절반 이상 \"AI 기술 고도화로 고용 불안정\"",
           "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KYUFKNTQxMTB3NmZYMThVcm1JUy1EYUgyNnJvZGhkaDdRbGFwN1hYZDVUS2I3RkZOaUxSR2FGNGhtWXJfZFFtQWhjUEJKXzZ6ODJiLXlJTXVlN0HSAWBBVV95cUxPTjhBblQ5a0FieWxrN1RTazgzM2pXZXFQSk9tcmtfSFdQdVlCbmlCR0x0c1pDbkZ1c1pGQUg0bTNoM3E2R1MycG1oSDh4dUpjOUh2VHczZnA2a1lfNlFwM18?oc=5",
-          "published_at": "2026-11-01T19:23:36+09:00"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYVROMkMxYVRuWWZCa21McVZQZ3VqSVNIWE5McFBCSEQxMDFleFl0NUJTS1JYVWgtM0dhajlfUUhJMVllMHhzT0lTOUE4NDU5NFdTNTNxVm5aWWdmUXRLQ9IBYEFVX3lxTE1CYVROMkMxYVRuWWZCa21McVZQZ3VqSVNIWE5McFBCSEQxMDFleFl0NUJTS1JYVWgtM0dhajlfUUhJMVllMHhzT0lTOUE4NDU5NFdTNTNxVm5aWWdmUXRLQw?oc=5",
+          "published_at": "2026-12-01T10:39:04+09:00"
+        },
+        {
+          "title": "조달청, 우수조달물품 지정에 AI기술 제품 분야 별도 신설",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJWVBobHVSNUQ2bi1FRTNaRjY4REkwY181NF9teTdBbkpORWFhcWs2bEhmcndTYXdXbVlqRVZudmlFcG1WclFGTnd1Y2FKUmh0azlxd3hhMVhfYVJuWEFROQ?oc=5",
+          "published_at": "2026-12-01T09:25:04+09:00"
+        },
+        {
+          "title": "조달청, 인공지능 기술 제품 공공 조달 진입 문턱 낮춘다",
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uYkMyWHJKRDRoNi1VVVduQlZzNnVrSDdQbE9zRjU5N2ZGckpwd0J2Ujl4cGRfMWhjQXNmVUlzQmE4LUQ5bVV4dVJNNVNJYmpsazJqdFIyVU5OS1XSAWBBVV95cUxOTlJqLW1BUExVNUxQcnBNQzUxNkhTWUR4ZVdMZzVvZTFmRnFNMURWaFd1dG9vLW9nS3V6eXNqT0VtRGhuWHpCYlhvblRXQUw3blNKNTgweDl4TW1lcXRXbzI?oc=5",
+          "published_at": "2026-12-01T09:23:48+09:00"
         }
       ],
       "window": "최근 36시간",
@@ -54,10 +60,22 @@
     "sds": {
       "items": [
         {
-          "title": "IT서비스 업계, 3분기 실적 '희비'…삼성SDS 웃고 포스코DX 흐림",
-          "source": "서울경제TV",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wdEVEbFRYeWx4dlhLbV9IUF9BQVN2b2FMQWFhVG16a0dhUWtxOVY3blRORVpJT3E1dklZZHdEMG1QeE41RWJsVHRkQ1AxNk9weFI4ZWFMNFRlV3k3RkJCbzNGcm8?oc=5",
-          "published_at": "2026-11-01T08:00:05+09:00"
+          "title": "삼성SDS, 고용노동부 '건강증진활동 우수사업장' 선정…양대 건강 인증 확보",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kd1Bsbk1PUVQxOG1KTG5CMmEtdjcySEJUUmlja3RKM3BtckFuODY5RWNHTVBNdHFyMzJrY1VmWUt1YWpUMVhiVVBIWHhkeUZ1UU1acnFyb3hoMXBYOHBTN2xzaDFPWXPSAWxBVV95cUxPeEowel9Gak9sNldMdF84YS1KQkNkRnlwVl9Xa09ONHJYTmxSb1g3NUUxVDlvN0lib2p4VVBINWRlQW1HVlR0NjI3RXRzOExLQTRXa2JQdXdMNnA5dkU1QlhDcDk0Vm5lMWZZMm0?oc=5",
+          "published_at": "2026-12-01T09:13:56+09:00"
+        },
+        {
+          "title": "[리포트 브리핑]삼성에스디에스, '안정적인 AI DC 사업자' 목표가 300,000원 - 미래에셋증권",
+          "source": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4ydDN0OFZ1UWpvYS1JZjFsa2NvU0FjSG1uby1qNkhiQXVGLWhtakVYWFVPZlk4VjN0LUVTLXZDZ0N4TFc2cEJUSmRIeEROMkJOUVNpa2xtY3Y3Nnow?oc=5",
+          "published_at": "2026-12-01T19:43:00+09:00"
+        },
+        {
+          "title": "삼성SDS, 고용노동부 '근로자 건강증진활동 우수사업장' 선정",
+          "source": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sQnNRY3l4bjJDdkg0Y0hmY2lLcW9COUVjdlJ6LUVvLXJxNXhPUlJrOHVHUVQyMHBVdHZKVVBRUkpkRW9NNFlCUnFNekswdw?oc=5",
+          "published_at": "2026-12-01T14:37:41+09:00"
         }
       ],
       "window": "최근 36시간",
@@ -65,40 +83,40 @@
     },
     "realestate_policy": {
       "items": [],
-      "window": "최근 72시간",
+      "window": "최근 36시간",
       "feed_url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EB%B6%80%EB%8F%99%EC%82%B0+%EB%8C%80%EC%B6%9C+%EA%B7%9C%EC%A0%9C+OR+%EC%A3%BC%ED%83%9D+%EC%84%B8%EC%A0%9C+OR+%EC%9E%AC%EA%B1%B4%EC%B6%95+%EC%A0%95%EC%B1%85"
     },
     "realestate_market": {
       "items": [
         {
-          "title": "[프리즘] ’월세 시대’ 현실로…서울 아파트 월세, 전세 첫 추월",
-          "source": "연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52X2tCczdacjFlcUVUWVN5QUhVREk0UkV0OGNfUFpJTkRJamVzbkphbV9kQlBmTEJoSmVVYUd3Rm9SVWljMmxCTDFON1NDR3FoYldCM2xzdUNQeGF5a1RET251ZzkwLXM?oc=5",
-          "published_at": "2026-11-01T09:17:00+09:00"
+          "title": "\"전세 감당 어려워\" 월세로 옮겨간다...서울 전월셋값 6%대 상승 전망",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PZ3VyY3J2M0xvT1FxT0k5a1BySHNuaXFaa0ZSNXBuZ181eUNad0I2cHBFN196cUNTQ0xRbXhYa2lXMzRUMWkzRFlRd19hSkYwRUs4ZXRSLTk4al9fZzlzanJWbXltVHdNU1HSAW9BVV95cUxQZjdqdERLS0ZxSFM2djd0aFZKREJtd3Q2UjhHeU5fUW4zWWNneEVtZ0Zob094dW9xcDlVMmFES3BkNEdEV3pHR2dBYW11QU5LS2xMWTkxR1FoV3JkeHowcGktSFNIcHh1blFaZklNUjA?oc=5",
+          "published_at": "2026-12-02T04:30:00+09:00"
         },
         {
-          "title": "서울 아파트값 90주째 오르고 전월세 7~8% 뛰었는데…대통령 “자산시장 정상화”",
-          "source": "경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RelJfdVFKLXhFVFpjMmlRckk3dEptSHp3RXZZX3pEWmF6bC1kSnMtVnpHcVgyNFg2YVdQVmVzZ1BkWFZrQzhmNjdSN2xCdG9nR3lVUl8weS05Z9IBX0FVX3lxTE5KVjV6X182aG82TTB4RlpaNXhSeTg1bGNHN1Y5TnRNYURfX2pSTExSb3FJQVVETTVYR0tOTW5NSlQ3ZjJDeTcxSnFOeVpyQ1R0ZEZkR3ZjUzVjSktBR0VN?oc=5",
-          "published_at": "2026-11-01T17:14:00+09:00"
+          "title": "30대 이하 서울 아파트 청약 당첨률 1%대…서울 평균 당첨 가점 63점",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlR2p0M0lDVEIxYUp2X2pVYVlhMGZOYXBmZWhsOVFzSjZkaFRZM1Awd3pTa2QtOHVhTFBzeUtkZjd2aUd5SHYweEJ5OEwzamhTSjJzZHp4Q2NDLVk?oc=5",
+          "published_at": "2026-12-02T06:05:00+09:00"
         },
         {
-          "title": "서울 아파트 평균 월셋값 1년 새 15%↑...'노도강' 가팔라",
-          "source": "YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzSzc0OHo3MUdham51N1BVNThBUjVHSmJJR01MT0VMb0swaVpWb0k0VFMwU3dCdGljd090aFVjN3lkTzlTUEFoVXpDVTNlY3YwNU1UWDhJMEh6RXJGTXc?oc=5",
-          "published_at": "2026-11-01T16:12:00+09:00"
+          "title": "전셋값 2년 새 8500만원↑…서울 아파트 전세 10건 중 3건 갱신청구권",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OSTJhZ0dGSFRWbUhiQ2pHZWJ2WG0xYUxVY18zeGItRXk4N0NORXM2RDZ1YlNFWWVmTU1hSzV3TlQ2a3c3WXdRa3FOdy1oc3FVazh5X1hOM3c4dnM?oc=5",
+          "published_at": "2026-12-02T05:05:00+09:00"
         },
         {
-          "title": "서울 집값 90주째 상승에…대통령은 “시장 정상화, 인내의 시간”",
-          "source": "경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZjNzQkQ1ZDY4ZU9MdWtRdWtZQ0IxZTlnaU5IcGVoMUZPQ3VfX1BKYjJUSk82V3VPUlVZU2prOVk4WDBYWU9qN0dwNnJwNUdkWTBBcXpIU3JaUdIBX0FVX3lxTE50SEhJZVFydVRCYWYwd3FnalRzelRteVdULTRfYlVLa3BaSlBhMnZWV01IRlJ0bXI4RG1iSDUwc1dFbHRSbFRUcUtONUtsS05ZSDlJdzdESUMxXzB3eDk4?oc=5",
-          "published_at": "2026-11-01T21:21:00+09:00"
+          "title": "\"서울 집값 하락\" 예상한 전문가도 \"경기는 오른다\"...반도체 훈풍에 '활활'",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaV2lHYnl1VktzVllHVUV2bU5YaHRPUDFWZUQ5aDNZR0VMT2pjMklLT0wwME40b0JsemVJTHVLYmpnUGNUbHVUT00td3htX2NGMlprbXZIT0NfVmExUjVkekdEUGZjR1RYUEHSAW9BVV95cUxPMEhFZzRqa2pNRkhGWjNpSmpEQ0JLT0x6SjZET0d4ZXRlVXhzdG9QUTVscXBTVDM2THFZZXMwSi1MUWhVc0RxYmVoRmY4NVpVbng5dkQ4cFNmemhFU184TmV2YWM1b3p5dk1samItV1E?oc=5",
+          "published_at": "2026-12-02T04:50:00+09:00"
         },
         {
-          "title": "서울 주거지도 다시 그린다…재개발·재건축 1200곳 '들썩'",
-          "source": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fVWZDTWhiRkxUWWdtckxaTWF2X1hBSHN6N0N6WHZPcGRVU0FhbFJVY3lrNzFFN19IVHJMNmllc09LdjFid3BnMHhGQjVDRjRZOU45NU1rSVRVdw?oc=5",
-          "published_at": "2026-11-02T08:45:03+09:00"
+          "title": "서울 아파트 입주 4000가구 줄어든다… 내년 수도권 전셋값 3~4% 상승 전망",
+          "source": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1VGVGlwa2xWOE1VSV85elFSNE9kQ1p4bHZ5UGV1SXp5a2E1anR0a0J5MUJ2b0VXY2xfaTRwMTVnNHZ2Q1FfS3RzNXJ0cWRYOVZMWU5rUVFjVEQzellTNTIyS3hkSHdSNkd3SDlQdF9pa19aMlM4N19iYmQ5MktaQzlvd1otX0ZJckkwanhqQmVhMHNxRnFwS9IBrAFBVV95cUxONE1sLU1OZlN4aDNCczJiS0hMUFpUOHJmRVNtemlHaE5wUEZaaVFYTnZ2RHQwbFIwQk5nd3Rsd283Q2tmVm83eUQxYTBhSU94UERBMndyNUMzbFBPNUtvRmw1dXRzNWE3QkYwb0lpSF9TaWFWSVRNZ25JbnlZMkpOa1ZHOUYyWkNqdVlFWUt6b1BFUF83LUhka2hjdjk2T2d5cFR1THRqMmxiaXkt?oc=5",
+          "published_at": "2026-12-01T16:34:00+09:00"
         }
       ],
       "window": "최근 36시간",
@@ -106,108 +124,99 @@
     },
     "realestate_presale": {
       "items": [],
-      "window": "최근 72시간",
+      "window": "최근 36시간",
       "feed_url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EC%84%9C%EC%9A%B8+%EA%B2%BD%EA%B8%B0+%EC%95%84%ED%8C%8C%ED%8A%B8+%EC%B2%AD%EC%95%BD+%EC%9E%85%EC%A3%BC%EC%9E%90%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0"
     },
     "samsung_baseball": {
       "items": [
         {
-          "title": "'데일리 MVP' 삼성 김지찬, 최형우 조언 새기고 적시타 두 방",
+          "title": "우승 기쁨을 이웃과 함께…삼성 라이온즈 선수들 4천만원 기부",
           "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT3h2RmZvTDN5VkJzT25fMGNnTjlTUkRnendrS2Y0eERSMjJYR0JHSm03NElNVlhvSEVNRndTdFp0eUhBZHVBZ19yTGdUV3BlWGE5dlVGUmEwN2_SAWBBVV95cUxOV0ZsWWRRV3FRZ3dISGhlUmpwRE5ieWo0SC16cW5Fa24tZk94bk45NnlZWUxiVVdINHRlSUtla2hhWWUyZjI4QXE4YmVDZmZJLXFJTXdHZTRKbjlheVpnbVI?oc=5",
-          "published_at": "2026-11-01T18:12:10+09:00"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xNmZmcGlCMWFRV1N0Zmp5cFpQUDBWSkhDZ3hVUHFWX0xHeHNuaDgtd3RYaWhBMDY3Tlc3bDktYVhpbjRtYTNpTWxaZjY1cERSdnkyVlkyRUlzQWvSAWBBVV95cUxNSUZQcF82Szg0NkhKSFFwZmxjSWlhRmoxa1poYzQtenk4a2ltMF9hcmVMVW5QNnROendOc2YtYy1FOVRiRmpxLWt6WkFzRk9FX25jblVwcm1MczM5a3c4ZTQ?oc=5",
+          "published_at": "2026-11-29T09:52:09+09:00"
         },
         {
-          "title": "박진만 삼성 감독 \"후라도·김지찬이 영웅…숨은 MVP는 이승민\"",
-          "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqd05VU0pVLWR1azRiNTR4blR1Z2ZVOXJqZlBtajV2MjB2TUxBN1BXUVU4QmdoSW5GUklEOHF2LTdlYUhUcUpWQmZIdnRJdjdxLW5CN3djQW55X2fSAWBBVV95cUxNS25yRzJWMm1YLVRJNkFCY1J5clg2WUN1cml0a2dFeFpaRkNTM04tWEZTWHdYcFFjUWI2bTdxOV9IcWVYY1BHZ0JYQUl4YTNiZVVKWjZ3dlBjaEJSLTNyWUQ?oc=5",
-          "published_at": "2026-11-01T17:37:46+09:00"
-        },
-        {
-          "title": "삼성 라이온즈, KIA 꺾고 2년 만에 한국시리즈 진출",
+          "title": "삼성라이온즈 우승 카퍼레이드…오늘 대구 도심 20년 만에 '들썩'",
           "source": "뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wM3BZa3dpb3FnSDAwZVNiU19MM3N2WnhpeFVSZDBENlJNYmxrUkkyZFBZZlJ4anBFZGpMdmtHSGNfUW8tU2dvT2pIaw?oc=5",
-          "published_at": "2026-11-01T17:29:59+09:00"
-        },
-        {
-          "title": "[뉴스1 PICK] 삼성, KIA 꺾고 한국시리즈 진출…'KT 기다려'",
-          "source": "뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ha2JhWXMyV3NEai1tc0lZQWxpQ2xVNk9rZ3VyS2RDYV95ZjlISkQyTWYxZi1fTzdsU2F3VmNpOGtNQ2gydjhRWkRPcDZSTGJCY0NSbVpGOA?oc=5",
-          "published_at": "2026-11-01T17:29:48+09:00"
-        },
-        {
-          "title": "[뉴스1 PICK] 삼성, KIA 꺾고 2년 만에 한국시리즈행",
-          "source": "뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BLUwtejZMQjlHNmlZZXllbEZsU19jbHhQY1cyblF1TW80VlEzTU9wMjl4SXQ3TU5aRjNOZ1BEYzFQVzBiTWsydUVia1Y3N2hOaEttbVluaw?oc=5",
-          "published_at": "2026-11-01T17:29:15+09:00"
-        },
-        {
-          "title": "kt 이강철 감독 \"삼성, 만만치 않은 팀…우리의 야구 하겠다\"",
-          "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UdnpQcDNsT29WeHZhaXczeGN2YWJ2RTRTVUZZXy02aXVJNGpLazZCb3AyZmQwT1JxWXZqdUxqUzliUkRCY3BMZFkzQWxhaV9IOTZkYTFpT2ljODDSAWBBVV95cUxPWVhXVk9hNEQtOXBxWFpvSTFOVng5U1NTQ1l3SjZrYi01dVpaS3N6UzA1S1RJejVkRUpZb3FpTnBTTEdaU25GR1Z1U0RoNzBpNlJmM2E3eGNYMHRuLUcyMk4?oc=5",
-          "published_at": "2026-11-01T17:06:48+09:00"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GaC1JZjIzM3N1NlRDbnFRYkhwdFZFSS0wT0V2eW1kcUJKaHFic3ljZ01EU1E5YXA3MHFhX21qUEhGNDlac29XWVJ3SGlDVVVwTlFWTTgwaEFPbnBORlJz?oc=5",
+          "published_at": "2026-11-29T09:14:41+09:00"
         }
       ],
-      "window": "최근 36시간",
+      "window": "최근 72시간",
       "feed_url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EC%82%BC%EC%84%B1+%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88+%EA%B2%BD%EA%B8%B0+%EA%B2%B0%EA%B3%BC+OR+%EC%82%BC%EC%84%B1+%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88+%EA%B2%BD%EA%B8%B0+%EC%9D%BC%EC%A0%95+OR+%EC%82%BC%EC%84%B1+%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88+%EA%B5%AC%EB%8B%A8+%EC%86%8C%EC%8B%9D"
     },
     "science_tech": {
       "items": [],
-      "window": "최근 36시간",
-      "feed_url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=AI+%EC%97%B0%EA%B5%AC"
+      "window": "최근 72시간",
+      "feed_url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EC%9A%B0%EC%A3%BC+%EC%97%B0%EA%B5%AC+OR+%EC%8B%A0%EC%86%8C%EC%9E%AC+%EC%97%B0%EA%B5%AC+OR+%EB%A1%9C%EB%B4%87+%EA%B8%B0%EC%88%A0+OR+%EC%83%9D%EB%AA%85%EA%B3%BC%ED%95%99+%EB%B0%9C%EA%B2%AC+OR+AI+%EC%97%B0%EA%B5%AC"
     },
     "italy_travel": {
       "items": [],
-      "window": "최근 30일",
+      "window": "최근 14일",
       "feed_url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%84+%EC%97%AC%ED%96%89+OR+%EB%A1%9C%EB%A7%88+%EC%97%AC%ED%96%89+OR+%EB%B2%A0%EB%84%A4%EC%B9%98%EC%95%84+%EA%B4%80%EA%B4%91+OR+%ED%94%BC%EB%A0%8C%EC%B2%B4+%EB%B0%95%EB%AC%BC%EA%B4%80+OR+%EB%B0%80%EB%9D%BC%EB%85%B8+%EA%B4%80%EA%B4%91"
     },
     "top": {
       "items": [
         {
-          "title": "서울 주거지도 다시 그린다…재개발·재건축 1200곳 '들썩'",
-          "source": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fVWZDTWhiRkxUWWdtckxaTWF2X1hBSHN6N0N6WHZPcGRVU0FhbFJVY3lrNzFFN19IVHJMNmllc09LdjFid3BnMHhGQjVDRjRZOU45NU1rSVRVdw?oc=5",
-          "published_at": "2026-11-02T08:45:03+09:00",
-          "category": "부동산"
-        },
-        {
-          "title": "서울 집값 90주째 상승에…대통령은 “시장 정상화, 인내의 시간”",
-          "source": "경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZjNzQkQ1ZDY4ZU9MdWtRdWtZQ0IxZTlnaU5IcGVoMUZPQ3VfX1BKYjJUSk82V3VPUlVZU2prOVk4WDBYWU9qN0dwNnJwNUdkWTBBcXpIU3JaUdIBX0FVX3lxTE50SEhJZVFydVRCYWYwd3FnalRzelRteVdULTRfYlVLa3BaSlBhMnZWV01IRlJ0bXI4RG1iSDUwc1dFbHRSbFRUcUtONUtsS05ZSDlJdzdESUMxXzB3eDk4?oc=5",
-          "published_at": "2026-11-01T21:21:00+09:00",
-          "category": "부동산"
-        },
-        {
-          "title": "서울 아파트값 90주째 오르고 전월세 7~8% 뛰었는데…대통령 “자산시장 정상화”",
-          "source": "경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RelJfdVFKLXhFVFpjMmlRckk3dEptSHp3RXZZX3pEWmF6bC1kSnMtVnpHcVgyNFg2YVdQVmVzZ1BkWFZrQzhmNjdSN2xCdG9nR3lVUl8weS05Z9IBX0FVX3lxTE5KVjV6X182aG82TTB4RlpaNXhSeTg1bGNHN1Y5TnRNYURfX2pSTExSb3FJQVVETTVYR0tOTW5NSlQ3ZjJDeTcxSnFOeVpyQ1R0ZEZkR3ZjUzVjSktBR0VN?oc=5",
-          "published_at": "2026-11-01T17:14:00+09:00",
-          "category": "부동산"
-        },
-        {
-          "title": "서울 아파트 평균 월셋값 1년 새 15%↑...'노도강' 가팔라",
-          "source": "YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzSzc0OHo3MUdham51N1BVNThBUjVHSmJJR01MT0VMb0swaVpWb0k0VFMwU3dCdGljd090aFVjN3lkTzlTUEFoVXpDVTNlY3YwNU1UWDhJMEh6RXJGTXc?oc=5",
-          "published_at": "2026-11-01T16:12:00+09:00",
-          "category": "부동산"
-        },
-        {
-          "title": "[뉴욕증시-주간전망] 애플·AMD, 급락세에 제동걸까…고용·선거도 주시",
-          "source": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13UVBYWFJSYXZyZndTbFo4VGhJZS1SSlo3M0tUaWd3Q1k3V25aNjliTTBoVjRBemtxV1o2bHRJN0pxOUVaRjRsQk1iNkNEcFFzcFhGUnpSVC1TLVE4UzJhMUR3Umh5MmtxTDRZajZCdjI?oc=5",
-          "published_at": "2026-11-01T07:00:06+09:00",
+          "title": "[뉴욕증시]AI 랠리에 나스닥 1.31% 상승 마감…美 10년물 5%",
+          "source": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGS3NhSkpPdExMSmc5TjQ1eDZ1Y1NBTElkdklrVXg1Ukd6NG84TW5Hdi00MlpKMWVGVW9qenE5SjE0cW9sdkQ3YzZRaVA1UDNJenhRTmtyTjRSSnl2RXVncA?oc=5",
+          "published_at": "2026-12-02T06:48:11+09:00",
           "category": "세계 경제"
         },
         {
-          "title": "이란 확전 우려에 국제유가 2%대 급등",
-          "source": "연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJV1VKOV9rZUxRRm04YWlaUDlfa2thNlJ5M3ZSWF84eVZ0TUxlZHpYZmZUREJkbk1nR2pUcmo3UTNHR1RHYTc4NzZGYmpPVGpZSERSZlpvZ3d2SlMtOGNJb3duSm5CSU0?oc=5",
-          "published_at": "2026-10-31T08:46:00+09:00",
+          "title": "“호르무즈 인근 유조선 폭발” 국제유가 5% 가까이 올랐다",
+          "source": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yT2xLZUFNWTFzOXZTcnNKYjc3NUdURzhvb2ZrZ0ZVZktIT09HR0E2d2lnc0VRc3M2ZFc1WW85V1hCMWhnaXVDakxHREVuS05uNG82VUxB?oc=5",
+          "published_at": "2026-12-02T06:35:50+09:00",
           "category": "세계 경제"
+        },
+        {
+          "title": "30대 이하 서울 아파트 청약 당첨률 1%대…서울 평균 당첨 가점 63점",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlR2p0M0lDVEIxYUp2X2pVYVlhMGZOYXBmZWhsOVFzSjZkaFRZM1Awd3pTa2QtOHVhTFBzeUtkZjd2aUd5SHYweEJ5OEwzamhTSjJzZHp4Q2NDLVk?oc=5",
+          "published_at": "2026-12-02T06:05:00+09:00",
+          "category": "부동산"
+        },
+        {
+          "title": "트럼프 “한국·중국·일본서 생산하면 엄청난 관세…美에 공장 지어야”[1일1트]",
+          "source": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtRTk0QXhCbmxrejR1UXZ3OFlsZ3VrREoyZ1VtSlBXU28xLW9lME1JeWVPSjlwZmI1bXpNdWZHYkg4U0o4LUtVZXluUEpSbUp3eU9NREtR?oc=5",
+          "published_at": "2026-12-02T05:45:31+09:00",
+          "category": "세계 주요 뉴스"
+        },
+        {
+          "title": "전셋값 2년 새 8500만원↑…서울 아파트 전세 10건 중 3건 갱신청구권",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OSTJhZ0dGSFRWbUhiQ2pHZWJ2WG0xYUxVY18zeGItRXk4N0NORXM2RDZ1YlNFWWVmTU1hSzV3TlQ2a3c3WXdRa3FOdy1oc3FVazh5X1hOM3c4dnM?oc=5",
+          "published_at": "2026-12-02T05:05:00+09:00",
+          "category": "부동산"
+        },
+        {
+          "title": "\"서울 집값 하락\" 예상한 전문가도 \"경기는 오른다\"...반도체 훈풍에 '활활'",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaV2lHYnl1VktzVllHVUV2bU5YaHRPUDFWZUQ5aDNZR0VMT2pjMklLT0wwME40b0JsemVJTHVLYmpnUGNUbHVUT00td3htX2NGMlprbXZIT0NfVmExUjVkekdEUGZjR1RYUEHSAW9BVV95cUxPMEhFZzRqa2pNRkhGWjNpSmpEQ0JLT0x6SjZET0d4ZXRlVXhzdG9QUTVscXBTVDM2THFZZXMwSi1MUWhVc0RxYmVoRmY4NVpVbng5dkQ4cFNmemhFU184TmV2YWM1b3p5dk1samItV1E?oc=5",
+          "published_at": "2026-12-02T04:50:00+09:00",
+          "category": "부동산"
+        },
+        {
+          "title": "\"전세살이 끝, 차라리 집 사자\" 이 동네 오른다?...전문가 콕 집은 지역",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZNU1xN3d1RWFKZDBfalNfUmY3SktoMThOM0tEakZSSlRfc1I1OENoQ1hTZDl5NmVOU1p1aUpJMHVycF9pakQydUxmLXBzN2lkVV9GMWdZZTVZamJZY1UwazhiZHR0ZWt2dUHSAW9BVV95cUxQaWkyU0M1OHRiMGZpaVFsS2dTYjJTNTBYOHRsalFpQ25PZjFNUm5ORldjNVh0c2Zhd3pTUFZLcEd3NGF3QlFUMTJkQWlZZW9VazhIakhuMWNCRVFMelBVYUp5WjZNa1JZYzVoZlVSSGM?oc=5",
+          "published_at": "2026-12-02T04:40:00+09:00",
+          "category": "부동산"
+        },
+        {
+          "title": "미국, 자국 기업에 ‘중국 내 사업 위험성’ 이례적인 경고",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rVk1oYW5Vc2E5alBXUFBwdFd2U3BSckJhS3NJenR3X0RySmlJbmFhVGd2dG56ZkgwdkhKaG5jVVdsMXpHbW0zQWFBbzlMN2c1bkhfUlFXUGFINHM3dlHSAWNBVV95cUxNenJDSVo3Q3I5SkRBeXNmLW4yQVZSMnczU0hYY2wweHZGZmdSbllDT2tOZWkwQU5ZSnNUeWhWZkNfbHFvRmxlX0g5cHZOYzJyYkFDdU94RWxiaVhyU3dyTVdFM0k?oc=5",
+          "published_at": "2026-12-01T20:07:17+09:00",
+          "category": "세계 주요 뉴스"
         }
       ],
-      "window": "최근 72시간",
+      "window": "최근 36시간",
       "feed_urls": [
+        "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EB%AF%B8%EA%B5%AD+%EC%A4%91%EA%B5%AD+%EA%B4%80%EC%84%B8",
         "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EB%89%B4%EC%9A%95+%EC%A6%9D%EC%8B%9C",
         "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EA%B5%AD%EC%A0%9C+%EC%9C%A0%EA%B0%80",
         "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR%3Ako&q=%EC%84%9C%EC%9A%B8+%EC%95%84%ED%8C%8C%ED%8A%B8"
