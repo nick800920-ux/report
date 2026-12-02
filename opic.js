@@ -205,6 +205,16 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-03": {
+      current: {
+        title: "집에서 쉬기와 밖에서 여가 보내기",
+        intro: "집과 야외에서 보내는 여가를 비교하고 선호가 어떻게 달라졌는지 이야기해 보세요. 실제 기출이 아닌 AL 연습 예시입니다.",
+        questions: ["Compare spending your free time at home with going out. Has your preference changed over time?"],
+        idea: "예전과 지금의 선호를 비교하고, 각각의 장점과 가족과 보낸 구체적인 경험을 덧붙입니다.",
+        answer: "I used to spend every free afternoon outside, but these days I enjoy relaxing at home too. Going out gives me fresh air and a change of scenery, especially after a busy week. At home, however, I can cook with my children and take things slowly. Last Sunday, we made pancakes together instead of visiting a crowded park. The kitchen was messy, but we laughed a lot. Now I choose based on our energy.",
+        vocab: [["a change of scenery", "기분 전환이 되는 환경 변화"], ["take things slowly", "여유 있게 지내다"], ["instead of", "~하는 대신"], ["based on our energy", "우리의 체력 상태에 따라"]]
+      }
+    },
     "2026-12-01": JSON.parse(JSON.stringify(daily)),
     "2026-12-02": {
       current: {
