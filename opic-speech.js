@@ -6,7 +6,7 @@
   panel.className = 'card speech-panel';
   panel.setAttribute('aria-label', '영어 음성 듣기');
   panel.innerHTML = `<h2>🔊 영어 음성 듣기</h2>
-    <div class="speech-options"><label>속도 <select id="speech-rate"><option value="0.7">0.7배 · 천천히</option><option value="0.85" selected>0.85배 · 연습용</option><option value="1">1배 · 보통</option><option value="1.2">1.2배 · 빠르게</option></select></label>
+    <div class="speech-options"><label>속도 <select id="speech-rate"><option value="0.7">0.7배 · 천천히</option><option value="0.85">0.85배 · 연습용</option><option value="1" selected>1배 · 보통</option><option value="1.2">1.2배 · 빠르게</option></select></label>
     <span>기본 영어 음성</span></div>
     <div class="speech-actions"><button type="button" data-read="opic-questions">▶ 질문 듣기</button><button type="button" data-read="opic-answer">▶ 답변 듣기</button><button type="button" data-read="opic-life-answer">▶ 회화 듣기</button><button type="button" id="speech-stop">■ 정지</button></div>
     <p id="speech-status" role="status" aria-live="polite">듣고 싶은 항목을 누르세요. 현재 선택한 날짜의 내용을 읽습니다.</p>
