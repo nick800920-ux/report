@@ -206,6 +206,14 @@
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
     "2026-12-03": {
+      life: {
+        title: "이탈리아 기차역에서 승강장 확인하기",
+        intro: "이탈리아 여행 중 역 직원에게 기차표를 보여 주고 승강장을 확인하는 10줄 연습 대화입니다. 승강장 번호는 연습용 예시이며 실제 안내 전광판을 확인하세요.",
+        questions: ["Ask a station worker which platform your train leaves from."],
+        idea: "목적지와 기차표를 보여 주고 승강장·엘리베이터 위치를 확인합니다.",
+        answer: "Traveler: Excuse me, is this the train to Florence?\nStaff: May I see your ticket, please?\nTraveler: Of course. Here it is.\nStaff: Your train leaves from platform six.\nTraveler: Where is platform six?\nStaff: Go straight and turn left.\nTraveler: Is there an elevator? We have some bags.\nStaff: Yes, it's next to the stairs.\nTraveler: Thank you. We'll check the departure board too.\nStaff: That's a good idea. Have a nice trip!",
+        vocab: [["Which platform?", "몇 번 승강장인가요?"], ["next to the stairs", "계단 옆에"], ["departure board", "출발 안내 전광판"]]
+      },
       current: {
         title: "집에서 쉬기와 밖에서 여가 보내기",
         intro: "집과 야외에서 보내는 여가를 비교하고 선호가 어떻게 달라졌는지 이야기해 보세요. 실제 기출이 아닌 AL 연습 예시입니다.",
@@ -622,17 +630,17 @@
     }
   };
   const topicForDay = day => dailyHistory[dateKeyForDay(day)]?.current || daily.current;
-  const everydayForDay = day => dailyHistory[dateKeyForDay(day)]?.life || daily.life;
+  const everydayForDay = day => dateKeyForDay(day) >= "2026-12-03" ? dailyHistory[dateKeyForDay(day)]?.life || null : null;
   const title = document.getElementById("opic-today-title");
   if (title) {
     title.textContent = topicForDay(today).title;
     const lifeTitle = document.getElementById("opic-life-today-title");
-    if (lifeTitle) lifeTitle.textContent = everydayForDay(today).title;
+    if (lifeTitle) lifeTitle.textContent = everydayForDay(today)?.title || "오늘의 회화 준비 중";
     const date = document.getElementById("opic-today-date");
     if (date) date.textContent = dateForDay(today);
   }
   const homeSummary = document.querySelector("#opic .panel p:last-of-type");
-  if (homeSummary) homeSummary.textContent = "OPIc AL 질문·답변과 고득점 전략, 핵심 표현을 연습합니다. 질문·답변을 음성으로 들을 수 있습니다.";
+  if (homeSummary) homeSummary.textContent = "OPIc AL 질문·답변, 고득점 전략과 이탈리아 여행 영어회화를 연습합니다. 기본 영어 음성으로 들을 수 있습니다.";
 
   const stockCallout = document.querySelector("#ideas .callout");
   if (stockCallout) {
@@ -683,6 +691,14 @@
   function render() {
     setText("opic-date", dateForDay(selectedDay) + (selectedDay === today ? " · 오늘" : ""));
     renderTopic("opic", topicForDay(selectedDay));
+    const conversation = document.getElementById("opic-conversation");
+    const life = everydayForDay(selectedDay);
+    if (conversation) {
+      conversation.hidden = !life;
+      if (life) renderTopic("opic-life", life);
+      else setText("opic-life-answer", "");
+    }
+    document.dispatchEvent(new Event("opic:render"));
     const earliestSavedDay = Math.round((Date.UTC(2026, 10, 3) - Date.UTC(2026, 9, 22)) / 86400000);
     const prev = document.getElementById("opic-prev");
     const next = document.getElementById("opic-next");
