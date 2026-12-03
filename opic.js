@@ -205,6 +205,24 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-04": {
+      current: {
+        title: "요리하다 실수했지만 즐거웠던 경험",
+        intro: "요리 중 생긴 문제와 해결 과정을 이야기하는 AL 연습 예시입니다. 실제 시험문제로 확인된 내용은 아닙니다.",
+        questions: ["Tell me about a time something went wrong while you were cooking. What happened, and how did you handle it?"],
+        idea: "요리 계획 → 당황했던 실수 → 가족과 해결한 방법 → 느낀 점 순서로 말합니다.",
+        answer: "Last weekend, I tried making pizza with my children. Everything was going well until I noticed a burning smell. I'd set the oven too high, and the edges had turned black. I felt embarrassed because I'd promised them a perfect dinner. Luckily, we had extra dough, so we started again and watched the oven carefully. Our second pizza looked funny but tasted amazing. We still laugh about my little cooking disaster.",
+        vocab: [["a burning smell", "타는 냄새"], ["set the oven too high", "오븐 온도를 너무 높게 맞추다"], ["start again", "다시 시작하다"], ["look funny", "모양이 우스워 보이다"]]
+      },
+      life: {
+        title: "이탈리아 식당에서 가족 식사 주문하기",
+        intro: "이탈리아 식당에서 자리와 메뉴를 묻는 10줄 연습 대화입니다. 음식과 서비스는 예시입니다.",
+        questions: ["Ask for a table for four and order food to share."],
+        idea: "인원수를 말하고 메뉴를 요청한 뒤, 아이들과 나눠 먹을 음식과 물을 주문합니다.",
+        answer: "Guest: Hello, do you have a table for four?\nServer: Yes, please follow me.\nGuest: Could we see the menu in English?\nServer: Of course. Here you are.\nGuest: Is this pasta spicy?\nServer: No, it isn't. It's good for children too.\nGuest: Great. We'd like two pastas and one pizza to share.\nServer: Certainly. Would you like some water?\nGuest: Yes, still water, please.\nServer: All right. I'll bring it now.",
+        vocab: [["a table for four", "네 명이 앉을 자리"], ["to share", "나눠 먹을"], ["still water", "탄산 없는 물"]]
+      }
+    },
     "2026-12-03": {
       life: {
         title: "이탈리아 기차역에서 승강장 확인하기",
