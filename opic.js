@@ -205,6 +205,24 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-05": {
+      current: {
+        title: "우리 동네 공원의 예전과 지금",
+        intro: "동네 장소의 변화를 비교하는 AL 연습 예시이며 실제 시험문제로 확인된 내용은 아닙니다.",
+        questions: ["How has a park in your neighborhood changed over the years, and how do you feel about those changes?"],
+        idea: "예전 모습 → 달라진 시설 → 가족과 이용하는 방식 → 장단점과 감정 순서로 비교합니다.",
+        answer: "The park near my home has changed quite a bit. Years ago, it had only a few benches and a dusty playground. Now there are shaded walking paths and a small outdoor stage. I used to just walk through it, but these days my family spends whole afternoons there. Last weekend, we watched a local band while the children danced. It gets noisier now, but I love how lively our neighborhood has become.",
+        vocab: [["quite a bit", "꽤 많이"], ["used to", "예전에는 ~하곤 했다"], ["shaded walking paths", "그늘진 산책로"], ["lively", "활기찬"]]
+      },
+      life: {
+        title: "이탈리아 박물관에서 입구와 짐 보관 묻기",
+        intro: "박물관 직원에게 입장 방법과 가방 보관을 묻는 10줄 연습 대화입니다. 실제 입장·보관 규정은 시설별로 확인하세요.",
+        questions: ["Ask a museum worker where to enter and whether you can bring your bag inside."],
+        idea: "표를 보여 주고 입구를 확인한 뒤, 가방 보관과 사진 촬영 가능 여부를 묻습니다.",
+        answer: "Visitor: Hello, we have tickets for this afternoon.\nStaff: Welcome. May I see your tickets?\nVisitor: Here they are. Which entrance should we use?\nStaff: Please use the door on your left.\nVisitor: Can I take this bag inside?\nStaff: Please leave large bags in the lockers.\nVisitor: Where are the lockers?\nStaff: They are next to the information desk.\nVisitor: Thank you. Can we take photos inside?\nStaff: Please check the signs in each room.",
+        vocab: [["Which entrance should we use?", "어느 입구로 들어가야 하나요?"], ["leave large bags in the lockers", "큰 가방을 보관함에 맡기다"], ["check the signs", "안내 표지를 확인하다"]]
+      }
+    },
     "2026-12-04": {
       current: {
         title: "요리하다 실수했지만 즐거웠던 경험",
