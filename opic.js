@@ -205,6 +205,24 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-06": {
+      current: {
+        title: "전화로 자전거 대여 조건 묻기",
+        intro: "전화 역할극 AL 연습 예시이며 실제 출제 문제라는 뜻은 아닙니다.",
+        questions: ["You want to rent bicycles for a family outing. Call the rental shop and ask three or four questions before making a reservation."],
+        idea: "전화 목적 → 어린이 자전거와 안전 장비 → 요금 → 날씨에 따른 변경 조건을 묻습니다.",
+        answer: "Hi, I'm calling because I'd like to rent some bicycles for a family outing this Saturday. There will be two adults and two children. Do you have smaller bikes for kids? Also, are helmets included in the rental price, or do we pay extra? Could you tell me how much a three-hour rental would cost? Finally, if it rains, would we be able to move our reservation to Sunday? Thanks for your help.",
+        vocab: [["I'm calling because", "~ 때문에 전화드렸어요"], ["included in the rental price", "대여 요금에 포함된"], ["pay extra", "추가 비용을 내다"], ["move our reservation", "예약을 변경하다"]]
+      },
+      life: {
+        title: "이탈리아 호텔에서 짐 맡기기",
+        intro: "체크인 전에 짐을 맡기는 10줄 영어회화입니다. 시간과 보관 조건은 연습용 예시입니다.",
+        questions: ["Ask the hotel receptionist to store your luggage before check-in."],
+        idea: "예약이 있다고 말하고 체크인 시각과 짐 보관 방법을 묻습니다.",
+        answer: "Guest: Hello, we have a reservation for tonight.\nReceptionist: Welcome. May I see your passports?\nGuest: Here you are. Can we check in now?\nReceptionist: Your room will be ready at three.\nGuest: Could we leave our bags here until then?\nReceptionist: Of course. How many bags do you have?\nGuest: We have three bags. Is there a fee?\nReceptionist: No, luggage storage is free for our guests.\nGuest: Thank you. We'll come back this afternoon.\nReceptionist: Here is your luggage tag. Please keep it.",
+        vocab: [["leave our bags here", "여기에 짐을 맡기다"], ["Is there a fee?", "요금이 있나요?"], ["luggage tag", "수하물 보관표"]]
+      }
+    },
     "2026-12-05": {
       current: {
         title: "우리 동네 공원의 예전과 지금",
