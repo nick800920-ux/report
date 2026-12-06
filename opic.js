@@ -205,6 +205,24 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-07": {
+      current: {
+        title: "요리하다 실수했던 경험",
+        intro: "예상치 못한 문제와 해결 과정을 이야기하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["Tell me about a time something went wrong while you were cooking. What happened, and how did you handle it?"],
+        idea: "요리 계획 → 실수와 당황한 감정 → 가족과 해결 → 느낀 점 순서로 말합니다.",
+        answer: "Last weekend, I tried making pancakes for my children. I had prepared everything, but I forgot to turn down the heat. The first pancake burned, and the kitchen smelled terrible. I felt embarrassed because everyone was waiting for breakfast. My daughter laughed and suggested we start again together. We lowered the heat and made smaller pancakes. They weren't perfect, but sharing the work made breakfast much more enjoyable than I'd expected.",
+        vocab: [["turn down the heat", "불을 줄이다"], ["feel embarrassed", "당황스럽다"], ["start again", "다시 시작하다"], ["more enjoyable than I'd expected", "예상했던 것보다 더 즐거운"]]
+      },
+      life: {
+        title: "이탈리아에서 식당까지 길 묻기",
+        intro: "도보로 식당을 찾아가는 10줄 영어회화입니다. 방향과 소요 시간은 연습용 예시입니다.",
+        questions: ["Ask someone how to walk to a restaurant near the square."],
+        idea: "목적지 → 방향 → 소요 시간 → 눈에 띄는 건물을 확인합니다.",
+        answer: "Traveler: Excuse me, is there a restaurant near this square?\nLocal: Yes, there's one next to the pharmacy.\nTraveler: How do we get there on foot?\nLocal: Go straight and turn left at the corner.\nTraveler: Is it far from here?\nLocal: No, it's about a five-minute walk.\nTraveler: Will we need to cross the street?\nLocal: Yes, use the crossing by the church.\nTraveler: Thank you. That's very helpful.\nLocal: You're welcome. Enjoy your meal!",
+        vocab: [["on foot", "걸어서"], ["turn left at the corner", "모퉁이에서 왼쪽으로 돌다"], ["a five-minute walk", "걸어서 5분 거리"]]
+      }
+    },
     "2026-12-06": {
       current: {
         title: "전화로 자전거 대여 조건 묻기",
