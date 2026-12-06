@@ -11,7 +11,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       window.spoken = [];
       window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
       Object.defineProperty(window, 'speechSynthesis', { value: {
-        getVoices: () => [{ lang: 'en-US', name: 'Test English', voiceURI: 'test' }],
+        getVoices: () => [{ lang: 'en-US', name: 'Microsoft David', voiceURI: 'male' }, { lang: 'en-US', name: 'Microsoft Zira', voiceURI: 'female' }],
         addEventListener: () => {}, cancel: () => {},
         speak: u => { window.spoken.push(u); u.onstart?.(); }
       }});
@@ -23,10 +23,13 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     if ((await page.locator('#opic-life-answer').innerText()).split('\n').length !== 10) throw Error('Conversation lines');
     await page.click('[data-read="opic-life-answer"]');
     if (await page.evaluate(() => spoken.at(-1).rate) !== 1) throw Error('Default playback rate must be 1');
-    if (!await page.evaluate(() => spoken.at(-1).voice == null && spoken.at(-1).lang === 'en-US')) throw Error('Non-default voice');
+    if (!await page.evaluate(() => spoken.at(-1).voice.voiceURI === 'male' && !spoken.at(-1).text.includes(':'))) throw Error('First speaker');
+    await page.evaluate(() => { for(let i=0;i<100;i++){ const u=spoken.at(-1);u.onend();if(u===spoken.at(-1))break; } });
+    if (!await page.evaluate(() => spoken.some(u => u.voice?.voiceURI === 'female'))) throw Error('Second speaker missing');
     if (await page.locator('#opic-links').count()) throw Error('Article section remains');
     if (!await page.locator('#opic-strategy').isVisible()) throw Error('Strategy missing');
     await page.click('[data-read="opic-answer"]');
+    if (!await page.evaluate(() => spoken.at(-1).voice == null)) throw Error('Answer must use default voice');
     if (!await page.evaluate(() => spoken.length > 0)) throw Error('No speech');
     await page.selectOption('#speech-rate', '0.7');
     await page.click('[data-read="opic-questions"]');
