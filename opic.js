@@ -205,6 +205,24 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-08": {
+      current: {
+        title: "음악을 듣는 방법의 변화",
+        intro: "과거와 현재를 비교하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["How has the way you listen to music changed over the years?"],
+        idea: "예전 습관 → 지금의 변화 → 장단점 → 개인적인 느낌 순서로 비교합니다.",
+        answer: "When I was younger, I bought CDs and listened to the same album for weeks. I still remember saving my allowance to buy my favorite singer's latest release. These days, I mostly stream music on my phone while commuting. It's much easier to discover new artists now, but I sometimes miss reading album booklets. Although technology has changed my habits, music still helps me relax after a stressful day.",
+        vocab: [["save my allowance", "용돈을 모으다"], ["while commuting", "출퇴근하면서"], ["discover new artists", "새로운 가수를 발견하다"], ["helps me relax", "긴장을 푸는 데 도움이 되다"]]
+      },
+      life: {
+        title: "이탈리아 식당에서 음식 주문하기",
+        intro: "가족과 식당에서 주문하는 10줄 연습 대화입니다. 메뉴와 서비스는 예시입니다.",
+        questions: ["Order a meal for your family at a restaurant in Italy."],
+        idea: "인원 → 메뉴 → 음식 주문 → 음료 → 추가 주문 순서로 말합니다.",
+        answer: "Guest: Hello, could we have a table for four?\nWaiter: Certainly. Please follow me.\nGuest: Could we see the menu in English?\nWaiter: Of course. Here you are.\nGuest: We'd like two pizzas and one pasta to share.\nWaiter: Sure. What would you like to drink?\nGuest: Still water, please.\nWaiter: Would you like anything else?\nGuest: Not for now, thank you.\nWaiter: You're welcome. I'll bring your water.",
+        vocab: [["a table for four", "네 명 자리"], ["to share", "나눠 먹을"], ["still water", "탄산 없는 물"]]
+      }
+    },
     "2026-12-07": {
       current: {
         title: "요리하다 실수했던 경험",
