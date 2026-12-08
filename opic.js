@@ -208,6 +208,13 @@
     "2026-12-09": {
       current: {
         title: "동네 도서관 묘사하기",
+        tips: [
+          { expression: "a quiet reading corner overlooking a garden", reason: "조용하다는 평가에 무엇이 보이는지 더하면 장소가 구체적으로 그려집니다. overlooking은 '~이 내려다보이는'이라는 뜻입니다.", example: "My favorite spot is a quiet reading corner overlooking a garden.", translation: "제가 가장 좋아하는 곳은 정원이 내려다보이는 조용한 독서 공간입니다." },
+          { expression: "While they choose comics, I browse travel books.", reason: "While로 가족이 동시에 하는 행동을 연결하세요. I read books만 말하는 것보다 일상 장면이 생생해집니다.", example: "While my children look for comics, I browse books about Italy.", translation: "아이들이 만화책을 찾는 동안 저는 이탈리아에 관한 책을 훑어봅니다." },
+          { expression: "What I love most is…", reason: "It is nice 대신 가장 좋아하는 점을 분명히 말할 때 쓰세요. 뒤에는 명사나 명사구를 넣으면 됩니다.", example: "What I love most is the soft light coming through the windows.", translation: "제가 가장 좋아하는 것은 창문으로 들어오는 부드러운 햇살입니다." },
+          { expression: "Even when my week has been hectic,…", reason: "바쁜 일주일과 평온한 도서관을 대비하면 이 장소가 자신에게 어떤 의미인지 설명하기 좋습니다. hectic은 '정신없이 바쁜'입니다.", example: "Even when my week has been hectic, a short visit helps me unwind.", translation: "일주일이 정신없이 바빴더라도 잠깐 들르면 긴장을 풀 수 있습니다." },
+          { expression: "helps me slow down and feel refreshed", reason: "I feel good 대신 장소가 내 기분에 주는 효과를 구체적으로 마무리하세요. help 뒤 동사원형을 나란히 연결합니다.", example: "Reading there helps me clear my mind and feel refreshed.", translation: "그곳에서 책을 읽으면 머리가 맑아지고 기분이 상쾌해집니다." }
+        ],
         intro: "장소를 구체적으로 묘사하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
         questions: ["Describe a library you enjoy visiting. What is it like, and why do you like going there?"],
         idea: "위치 → 내부 분위기 → 평소 활동 → 개인적인 의미 순서로 묘사합니다.",
@@ -796,9 +803,28 @@
     vocab.replaceChildren();
     topic.vocab.slice(0, prefix === "opic" ? 7 : 3).forEach(([word, meaning]) => addItem(vocab, word, meaning));
   }
+  const strategyBox = document.getElementById("opic-strategy");
+  const legacyStrategy = strategyBox?.innerHTML || "";
+  function renderStrategy(topic) {
+    if (!strategyBox) return;
+    if (dateKeyForDay(selectedDay) < "2026-12-09") { strategyBox.innerHTML = legacyStrategy; return; }
+    strategyBox.replaceChildren();
+    const add = (tag, text, cls) => { const el = document.createElement(tag); el.textContent = text; if (cls) el.className = cls; strategyBox.append(el); };
+    add("h2", "오픽 고득점 전략 · 이 답변의 표현 팁");
+    add("p", `${topic.title} — 위 답변에서 표현을 골라 내 경험에 맞게 바꿔 말해 보세요.`);
+    if (!topic.tips?.length) add("p", "이 날짜의 답변별 표현 팁은 아직 준비 중입니다.");
+    (topic.tips || []).forEach((tip, i) => {
+      add("h3", `${i + 1}. ${tip.expression}`);
+      add("p", tip.reason);
+      add("blockquote", tip.example, "answer");
+      add("p", tip.translation);
+    });
+    add("p", "예문은 답변에 모두 추가하지 말고 1~2개를 골라 기존 문장과 바꿔 연습하세요. 60~80단어는 짧은 연습 분량이며, 특정 표현 사용이 AL 등급을 보장하지는 않습니다.", "note");
+  }
   function render() {
     setText("opic-date", dateForDay(selectedDay) + (selectedDay === today ? " · 오늘" : ""));
     renderTopic("opic", topicForDay(selectedDay));
+    renderStrategy(topicForDay(selectedDay));
     const conversation = document.getElementById("opic-conversation");
     const life = everydayForDay(selectedDay);
     if (conversation) {
