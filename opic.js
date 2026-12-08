@@ -205,6 +205,24 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-09": {
+      current: {
+        title: "동네 도서관 묘사하기",
+        intro: "장소를 구체적으로 묘사하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["Describe a library you enjoy visiting. What is it like, and why do you like going there?"],
+        idea: "위치 → 내부 분위기 → 평소 활동 → 개인적인 의미 순서로 묘사합니다.",
+        answer: "My favorite library is a small building near my apartment. It has large windows, wooden tables, and a quiet reading corner overlooking a garden. I usually go there on Saturday mornings with my children. While they choose comics, I browse travel books. What I love most is the peaceful atmosphere. Even when my week has been hectic, spending an hour there helps me slow down and feel refreshed.",
+        vocab: [["overlooking a garden", "정원이 내려다보이는"], ["browse travel books", "여행 책을 훑어보다"], ["peaceful atmosphere", "평온한 분위기"], ["feel refreshed", "기분이 상쾌해지다"]]
+      },
+      life: {
+        title: "이탈리아 박물관에서 오디오 가이드 빌리기",
+        intro: "박물관 안내 데스크에서 나누는 10줄 연습 대화입니다. 제공 언어·요금은 가상 예시이며 실제 시설 안내가 아닙니다.",
+        questions: ["Ask about renting an audio guide at a museum in Italy."],
+        idea: "대여 가능 여부 → 언어 → 사용법 → 반납 장소를 묻습니다.",
+        answer: "Visitor: Hello, can I rent an audio guide?\nStaff: Yes. Which language would you like?\nVisitor: Do you have one in Korean?\nStaff: Yes, we do.\nVisitor: Great. How do I use it?\nStaff: Enter the number beside each painting.\nVisitor: Can I pause it whenever I want?\nStaff: Of course. Just press this button.\nVisitor: Where should I return it?\nStaff: At the desk near the exit.",
+        vocab: [["rent an audio guide", "오디오 가이드를 빌리다"], ["beside each painting", "각 그림 옆에"], ["near the exit", "출구 근처에"]]
+      }
+    },
     "2026-12-08": {
       current: {
         title: "음악을 듣는 방법의 변화",
