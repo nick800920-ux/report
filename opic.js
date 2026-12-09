@@ -205,6 +205,31 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-10": {
+      current: {
+        title: "고장 난 청소기 교환 문의하기",
+        intro: "매장에 전화해 문제를 설명하고 해결 방법을 묻는 AL 역할극 연습이며 실제 출제 문제는 아닙니다.",
+        questions: ["You bought a vacuum cleaner yesterday, but it does not work. Call the store, explain the problem, and ask about possible solutions."],
+        idea: "인사와 구매 사실 → 문제와 시도한 조치 → 교환·환불 문의 → 준비물 확인 순서로 전화하세요.",
+        answer: "Hi, I'm calling about a vacuum cleaner I bought yesterday. It worked briefly, but now it won't turn on. I've checked the plug and tried another outlet, so I don't think the power supply is the problem. Could I exchange it for a working one? If that model is unavailable, would a refund be possible? Also, should I bring the original packaging along with my receipt? Thanks for your help.",
+        vocab: [["I'm calling about…", "~에 관해 전화드렸습니다"], ["won't turn on", "켜지지 않다"], ["exchange it for…", "그것을 ~로 교환하다"], ["along with my receipt", "영수증과 함께"]],
+        tips: [
+          { expression: "I'm calling about…", reason: "전화 역할극에서는 용건부터 말하면 실제 통화처럼 시작할 수 있습니다. about 뒤에 제품이나 예약을 넣으세요.", example: "I'm calling about a coffee machine I bought last week.", translation: "지난주에 산 커피 머신에 관해 전화드렸습니다." },
+          { expression: "It worked briefly, but now it won't turn on.", reason: "처음 상태와 현재 문제를 but으로 대비하면 고장 상황이 명확해집니다. won't는 여기서 기기가 작동하지 않는다는 뜻입니다.", example: "It worked this morning, but now it won't charge.", translation: "오늘 아침에는 작동했는데 지금은 충전이 되지 않습니다." },
+          { expression: "I've checked the plug and tried another outlet", reason: "이미 시도한 조치를 현재완료로 설명하면 직원이 같은 확인을 반복하지 않고 해결책을 안내하기 좋습니다.", example: "I've restarted it twice, but the screen is still blank.", translation: "두 번 다시 켜 봤지만 화면이 여전히 나오지 않습니다." },
+          { expression: "If that model is unavailable, would a refund be possible?", reason: "교환이 안 될 경우의 대안까지 조건문으로 제시하세요. would … be possible은 정중하게 가능 여부를 묻는 표현입니다.", example: "If an exchange isn't possible, could I get a refund instead?", translation: "교환이 불가능하다면 대신 환불받을 수 있을까요?" },
+          { expression: "should I bring… along with my receipt?", reason: "마지막에 가져갈 물건을 확인하면 실제 문제 해결로 이어지는 통화가 됩니다. along with는 '~와 함께'입니다.", example: "Should I bring the charger along with my receipt?", translation: "영수증과 함께 충전기도 가져가야 하나요?" }
+        ]
+      },
+      life: {
+        title: "이탈리아 호텔에 짐 맡기기",
+        intro: "체크아웃 후 프런트에 짐 보관을 부탁하는 10줄 연습 대화입니다. 보관 조건은 가상 예시이며 숙소마다 다릅니다.",
+        questions: ["Ask the hotel receptionist to store your bags after checkout."],
+        idea: "보관 가능 여부 → 찾을 시간 → 요금 → 보관증을 확인합니다.",
+        answer: "Guest: Hello, we're checking out. Can we leave our bags here?\nReceptionist: Of course. When will you collect them?\nGuest: Around four this afternoon. Is that okay?\nReceptionist: Yes, that's fine.\nGuest: Is there a fee?\nReceptionist: No, it's free for our guests.\nGuest: Thank you. Do we need a luggage tag?\nReceptionist: Yes. Keep this ticket, please.\nGuest: Great. We'll come back before four.\nReceptionist: Enjoy your last day in Rome!",
+        vocab: [["leave our bags here", "여기에 짐을 맡기다"], ["Is there a fee?", "요금이 있나요?"], ["luggage tag", "수하물 보관표"]]
+      }
+    },
     "2026-12-09": {
       current: {
         title: "동네 도서관 묘사하기",
