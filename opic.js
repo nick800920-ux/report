@@ -205,6 +205,31 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-11": {
+      current: {
+        title: "처음 만든 요리가 실패했던 경험",
+        intro: "실수와 해결 과정을 이야기하는 AL 경험형 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["Tell me about a time when cooking did not go as planned. What happened, and how did you handle it?"],
+        idea: "처음 도전한 요리 → 실수와 감정 → 해결 방법 → 배운 점 순서로 이야기합니다.",
+        answer: "Last month, I tried making pasta for my family without following a recipe. I was so busy preparing the sauce that I forgot about the noodles. By the time I checked, they were far too soft. I felt embarrassed, but my children suggested turning everything into a baked pasta dish. We added cheese and put it in the oven. Surprisingly, everyone enjoyed it. That experience taught me to stay flexible when things go wrong.",
+        vocab: [["without following a recipe", "조리법을 따르지 않고"], ["By the time I checked", "제가 확인했을 때는"], ["far too soft", "너무 많이 무른"], ["stay flexible", "유연하게 대처하다"]],
+        tips: [
+          { expression: "I was so busy… that I forgot…", reason: "실수의 원인을 so…that으로 연결하면 단순한 사건 나열을 피할 수 있습니다.", example: "I was so busy setting the table that I forgot to check the oven.", translation: "식탁을 차리느라 너무 바빠서 오븐을 확인하는 것을 잊었습니다." },
+          { expression: "By the time I checked,…", reason: "문제를 알아챈 시점을 보여 주는 표현입니다. 뒤에 그때의 상태를 과거형으로 설명하세요.", example: "By the time I checked, the soup was almost cold.", translation: "제가 확인했을 때는 수프가 거의 식어 있었습니다." },
+          { expression: "suggested turning everything into…", reason: "suggest 뒤에는 동명사를 써서 누가 어떤 해결책을 제안했는지 구체적으로 말하세요.", example: "My wife suggested turning the leftover vegetables into soup.", translation: "아내는 남은 채소로 수프를 만들자고 제안했습니다." },
+          { expression: "Surprisingly, everyone enjoyed it.", reason: "예상과 달랐던 결과를 짧게 강조하며 마무리로 연결할 수 있습니다.", example: "Surprisingly, the dish tasted better than I expected.", translation: "놀랍게도 그 요리는 예상보다 맛있었습니다." },
+          { expression: "That experience taught me to stay flexible", reason: "사건 설명 뒤에 배운 점을 덧붙이세요. taught me to 뒤에 앞으로 실천할 행동을 넣습니다.", example: "That experience taught me to ask for help instead of panicking.", translation: "그 경험을 통해 당황하기보다 도움을 요청해야 한다는 것을 배웠습니다." }
+        ]
+      },
+      life: {
+        title: "이탈리아 약국에서 물집 밴드 사기",
+        intro: "많이 걸은 뒤 약국에서 물집용 밴드를 찾는 10줄 연습 대화입니다. 실제 제품 사용법은 포장 안내를 확인하세요.",
+        questions: ["Ask a pharmacist in Italy for blister plasters."],
+        idea: "필요한 물품 → 위치 → 크기 → 개수 → 결제를 확인합니다.",
+        answer: "Traveler: Hello, do you sell blister plasters?\nPharmacist: Yes, they're on this shelf.\nTraveler: I need some for my heels.\nPharmacist: These come in different sizes.\nTraveler: Can I see the larger ones?\nPharmacist: Of course. Here you are.\nTraveler: How many are in this box?\nPharmacist: There are five.\nTraveler: I'll take one box. Can I pay by card?\nPharmacist: Certainly. Please use this machine.",
+        vocab: [["blister plasters", "물집용 밴드"], ["different sizes", "다양한 크기"], ["I'll take one box", "한 상자 살게요"]]
+      }
+    },
     "2026-12-10": {
       current: {
         title: "고장 난 청소기 교환 문의하기",
