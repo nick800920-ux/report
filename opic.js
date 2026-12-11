@@ -205,6 +205,31 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-12": {
+      current: {
+        title: "실내 운동과 야외 운동 비교하기",
+        intro: "두 가지 운동 환경을 비교하고 선호를 설명하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["Compare exercising at a gym with exercising outdoors. Which do you prefer, and why?"],
+        idea: "두 환경의 장점 → 불편한 점 → 내 선호 → 예외 상황 순서로 비교합니다.",
+        answer: "A gym is convenient because I can exercise regardless of the weather. However, running on a treadmill sometimes feels repetitive. Outdoors, the changing scenery makes exercise more enjoyable, and I don't have to pay a membership fee. The downside is that rain can interrupt my plans. Personally, I prefer walking in the park because it clears my head after work. On rainy days, though, I stick to a short workout at home.",
+        vocab: [["regardless of the weather", "날씨와 상관없이"], ["feels repetitive", "반복적으로 느껴지다"], ["The downside is that…", "단점은 ~라는 것이다"], ["clears my head", "머리를 맑게 해 주다"], ["stick to", "~을 유지하다"]],
+        tips: [
+          { expression: "regardless of the weather", reason: "실내 운동의 장점을 구체적인 조건과 연결하세요. regardless of 뒤에는 명사나 명사구를 씁니다.", example: "I can use the indoor pool regardless of the weather.", translation: "날씨와 상관없이 실내 수영장을 이용할 수 있습니다." },
+          { expression: "However, … feels repetitive.", reason: "장점 뒤에 however로 아쉬운 점을 연결하면 한쪽만 칭찬하지 않고 비교할 수 있습니다.", example: "However, doing the same routine every day feels repetitive.", translation: "하지만 매일 같은 운동을 하는 것은 반복적으로 느껴집니다." },
+          { expression: "The downside is that…", reason: "야외 운동의 단점을 분명하게 소개하세요. that 뒤에 주어와 동사가 있는 문장을 넣습니다.", example: "The downside is that the park gets crowded on weekends.", translation: "단점은 주말에 공원이 붐빈다는 것입니다." },
+          { expression: "I prefer… because it clears my head", reason: "비교를 끝낸 뒤 자신의 선택과 이유를 말하세요. clears my head는 운동 후의 정신적인 효과를 자연스럽게 나타냅니다.", example: "I prefer an evening walk because it clears my head after a busy day.", translation: "바쁜 하루 뒤 머리를 맑게 해 주기 때문에 저녁 산책을 더 좋아합니다." },
+          { expression: "On rainy days, though, I stick to…", reason: "선호를 말한 뒤 예외 상황을 덧붙이면 답변이 현실적입니다. stick to 뒤에 유지하는 활동이나 계획을 넣으세요.", example: "On rainy days, though, I stick to simple stretches indoors.", translation: "다만 비 오는 날에는 실내에서 간단한 스트레칭을 합니다." }
+        ]
+      },
+      life: {
+        title: "이탈리아 투어 집결 장소 확인하기",
+        intro: "투어 직원과 만날 위치와 시간을 확인하는 10줄 연습 대화입니다. 장소·시간·표식은 가상 예시이므로 실제 예약 안내를 따르세요.",
+        questions: ["Ask a tour assistant where to meet your guide in Italy."],
+        idea: "투어 이름 → 집결 위치 → 도착 시간 → 가이드 표식 → 준비물을 확인합니다.",
+        answer: "Traveler: Hello, where does the walking tour meet?\nAssistant: By the fountain in the main square.\nTraveler: What time should we be there?\nAssistant: Please arrive at nine fifteen.\nTraveler: How will we recognize our guide?\nAssistant: She'll be holding a yellow sign.\nTraveler: Do we need printed tickets?\nAssistant: No, you can show them on your phone.\nTraveler: Thank you. We'll be there early.\nAssistant: Great. Enjoy your tour!",
+        vocab: [["Where does the tour meet?", "투어 집결 장소가 어디인가요?"], ["recognize our guide", "우리 가이드를 알아보다"], ["show them on your phone", "휴대폰으로 그것들을 보여 주다"]]
+      }
+    },
     "2026-12-11": {
       current: {
         title: "처음 만든 요리가 실패했던 경험",
