@@ -205,6 +205,31 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-13": {
+      current: {
+        title: "집에서 쉬는 일요일의 일상",
+        intro: "평소 휴일의 일상과 그 이유를 설명하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["What do you usually do when you spend a Sunday at home? Describe your routine and explain why you enjoy it."],
+        idea: "느긋한 아침 → 가족과 하는 일 → 오후 활동 → 이 일상이 주는 의미를 연결합니다.",
+        answer: "On Sundays, I try not to rush. I make coffee and enjoy a quiet breakfast before my children wake up. Once everyone is up, we tidy the living room together and decide what to have for lunch. In the afternoon, I usually read while the kids play nearby. It may sound ordinary, but having no strict schedule is a welcome change. By evening, I feel recharged and ready for the week ahead.",
+        vocab: [["try not to rush", "서두르지 않으려고 하다"], ["Once everyone is up", "모두 일어나면"], ["a welcome change", "반가운 변화"], ["feel recharged", "재충전된 기분이 들다"]],
+        tips: [
+          { expression: "I try not to rush", reason: "휴일에 어떤 태도로 시간을 보내는지 먼저 말하세요. try not to 뒤에는 동사원형을 씁니다.", example: "On weekends, I try not to check my work messages.", translation: "주말에는 업무 메시지를 확인하지 않으려고 합니다." },
+          { expression: "Once everyone is up,…", reason: "then을 반복하는 대신 다음 활동의 시작 조건을 연결하세요. 여기서 up은 잠에서 일어난 상태입니다.", example: "Once everyone is up, we make pancakes together.", translation: "모두 일어나면 함께 팬케이크를 만듭니다." },
+          { expression: "I usually read while the kids play nearby", reason: "while로 동시에 하는 활동을 연결하면 가족이 함께 있는 장면을 구체적으로 보여 줄 수 있습니다.", example: "I listen to music while my daughter draws beside me.", translation: "딸이 제 옆에서 그림을 그리는 동안 저는 음악을 듣습니다." },
+          { expression: "It may sound ordinary, but…", reason: "평범한 일상이어도 자신에게 특별한 이유를 덧붙이는 전환 표현입니다. but 뒤에 개인적인 의미를 말하세요.", example: "It may sound ordinary, but cooking together is my favorite part of Sunday.", translation: "평범하게 들릴 수 있지만 함께 요리하는 것이 일요일에 제가 가장 좋아하는 시간입니다." },
+          { expression: "I feel recharged and ready for the week ahead", reason: "I feel good보다 휴식의 효과를 구체적으로 마무리할 수 있습니다. ready for 뒤에는 준비하는 대상을 넣습니다.", example: "After a relaxing evening, I feel recharged and ready for Monday.", translation: "편안한 저녁을 보내고 나면 재충전되어 월요일을 맞을 준비가 된 기분입니다." }
+        ]
+      },
+      life: {
+        title: "이탈리아 호텔에서 체크아웃 후 짐 맡기기",
+        intro: "호텔 프런트에서 짐 보관을 부탁하는 10줄 연습 대화입니다. 보관 가능 여부와 비용은 실제 호텔에 확인하세요.",
+        questions: ["Ask the hotel receptionist to store your luggage after checkout."],
+        idea: "보관 가능 여부 → 찾으러 올 시간 → 비용 → 보관표를 확인합니다.",
+        answer: "Guest: Could we leave our bags here after checkout?\nReceptionist: Of course. When will you collect them?\nGuest: Around four this afternoon. Is that okay?\nReceptionist: Yes. How many bags do you have?\nGuest: Two suitcases and a small backpack.\nReceptionist: All right. I'll put them in our storage room.\nGuest: Is there a charge for this service?\nReceptionist: No, it's free for our guests.\nGuest: Thank you. Do we need a receipt?\nReceptionist: Yes, please bring this luggage tag when you return.",
+        vocab: [["leave our bags here", "여기에 짐을 맡기다"], ["Is there a charge?", "비용이 있나요?"], ["luggage tag", "수하물 보관표"]]
+      }
+    },
     "2026-12-12": {
       current: {
         title: "실내 운동과 야외 운동 비교하기",
