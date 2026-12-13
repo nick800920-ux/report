@@ -205,6 +205,31 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-14": {
+      current: {
+        title: "배송된 의자에 문제가 있어 전화하기",
+        intro: "교환을 요청하고 대안을 협의하는 전화 역할극 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["You received a damaged chair. Call the store, explain the problem, and ask about a replacement or another solution."],
+        idea: "전화 목적 → 손상 설명 → 교환 요청 → 대안 → 수거·확인 요청 순서로 말합니다.",
+        answer: "Hello, I'm calling about a chair that arrived this morning. Unfortunately, one of the legs is cracked, so I can't use it safely. Could you arrange a replacement? I see, that model is out of stock. In that case, would it be possible to get a refund instead? Also, could you collect the damaged chair from my home? Friday afternoon works for me. Please send me a confirmation by email. Thank you for your help.",
+        vocab: [["I'm calling about…", "~ 때문에 전화드렸습니다"], ["arrange a replacement", "교환을 진행하다"], ["out of stock", "품절인"], ["In that case", "그렇다면"], ["get a refund", "환불받다"]],
+        tips: [
+          { expression: "I'm calling about a chair that arrived this morning", reason: "전화 역할극에서는 용건부터 밝히세요. that 뒤에 언제 받은 물건인지 덧붙이면 문제 대상을 구체적으로 설명할 수 있습니다.", example: "I'm calling about a lamp that arrived yesterday.", translation: "어제 도착한 램프 때문에 전화드렸습니다." },
+          { expression: "one of the legs is cracked, so I can't use it safely", reason: "손상 상태와 그 결과를 so로 연결하세요. broken만 말하기보다 실제 문제와 불편이 명확해집니다.", example: "The handle is loose, so I can't carry the bag safely.", translation: "손잡이가 헐거워서 가방을 안전하게 들 수 없습니다." },
+          { expression: "Could you arrange a replacement?", reason: "불만만 설명하지 말고 원하는 해결책을 정중하게 요청하세요. Could you 뒤에 동사원형을 씁니다.", example: "Could you arrange a replacement before the weekend?", translation: "주말 전에 교환을 진행해 주실 수 있나요?" },
+          { expression: "In that case, would it be possible to get a refund instead?", reason: "품절이라는 상대방의 가상 답변에 반응하며 대안을 제시하세요. instead로 교환 대신 환불을 원한다는 뜻을 분명히 합니다.", example: "In that case, would it be possible to choose a different model instead?", translation: "그렇다면 대신 다른 모델을 선택할 수 있을까요?" },
+          { expression: "Friday afternoon works for me", reason: "수거 일정에 동의하는 자연스러운 표현입니다. works for me는 기계 작동이 아니라 내 일정에 괜찮다는 뜻입니다.", example: "Tuesday morning works for me. Please confirm the pickup time.", translation: "화요일 오전이면 괜찮습니다. 수거 시간을 확인해 주세요." }
+        ]
+      },
+      life: {
+        title: "이탈리아 기차역에서 열차 지연 확인하기",
+        intro: "역무원에게 지연과 승강장을 묻는 10줄 연습 대화입니다. 지연 시간과 승강장은 가상 예시이며 실제 전광판을 확인하세요.",
+        questions: ["Ask a station employee about a delayed train to Florence."],
+        idea: "지연 여부 → 예상 시간 → 승강장 변경 → 확인 방법을 묻습니다.",
+        answer: "Traveler: Excuse me, is the train to Florence delayed?\nEmployee: Yes, it's about twenty minutes late.\nTraveler: Is it still leaving from platform five?\nEmployee: For now, yes. Please watch the departure board.\nTraveler: Could the platform change?\nEmployee: Yes. There will also be an announcement.\nTraveler: Where can we wait with our children?\nEmployee: There are seats near the information desk.\nTraveler: Thank you. We'll keep checking the board.\nEmployee: You're welcome. Have a good trip!",
+        vocab: [["Is the train delayed?", "열차가 지연되나요?"], ["departure board", "출발 안내 전광판"], ["Could the platform change?", "승강장이 바뀔 수도 있나요?"]]
+      }
+    },
     "2026-12-13": {
       current: {
         title: "집에서 쉬는 일요일의 일상",
