@@ -205,6 +205,31 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-15": {
+      current: {
+        title: "처음 요리하다 실수한 경험",
+        intro: "예상치 못한 요리 실수와 대처를 이야기하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["Tell me about a time something went wrong while you were cooking. What happened, and what did you do?"],
+        idea: "요리 계획 → 실수 발견 → 감정 → 대안 → 느낀 점을 연결합니다.",
+        answer: "Last month, I tried making pancakes for my children. I was so busy preparing fruit that I forgot to lower the heat. Suddenly, I smelled something burning. The first pancake was completely black, and I felt embarrassed. Instead of giving up, I cleaned the pan and started again over low heat. My daughter helped me watch the next batch. They weren't perfect, but we enjoyed breakfast together. I learned to slow down and ask for help.",
+        vocab: [["lower the heat", "불을 줄이다"], ["smell something burning", "무언가 타는 냄새를 맡다"], ["Instead of giving up", "포기하는 대신"], ["the next batch", "다음번에 굽는 분량"], ["ask for help", "도움을 요청하다"]],
+        tips: [
+          { expression: "I was so busy preparing fruit that I forgot to lower the heat", reason: "so…that으로 실수가 생긴 이유와 결과를 연결하세요. busy 뒤에는 동사-ing를 씁니다.", example: "I was so busy setting the table that I forgot to check the oven.", translation: "식탁을 차리느라 너무 바빠서 오븐을 확인하는 것을 잊었습니다." },
+          { expression: "Suddenly, I smelled something burning", reason: "냄새처럼 감각으로 알아차린 순간을 넣으면 문제 발생 장면이 구체적입니다.", example: "Suddenly, I smelled something burning and rushed into the kitchen.", translation: "갑자기 무언가 타는 냄새가 나서 주방으로 달려갔습니다." },
+          { expression: "Instead of giving up", reason: "instead of 뒤에 동사-ing를 써서 문제에 어떻게 대처했는지 전환하세요.", example: "Instead of giving up, I asked my wife for a few cooking tips.", translation: "포기하는 대신 아내에게 요리 요령을 몇 가지 물었습니다." },
+          { expression: "They weren't perfect, but we enjoyed breakfast together", reason: "결과가 완벽하지 않아도 좋았던 점을 but으로 대비하면 솔직한 마무리가 됩니다.", example: "The pancakes looked a little strange, but everyone wanted more.", translation: "팬케이크 모양은 조금 이상했지만 모두 더 먹고 싶어 했습니다." },
+          { expression: "I learned to slow down and ask for help", reason: "사건에서 배운 점으로 끝내세요. learned to 뒤의 동사 두 개를 and로 연결합니다.", example: "I learned to prepare everything first and take my time.", translation: "먼저 모든 것을 준비하고 여유 있게 해야 한다는 것을 배웠습니다." }
+        ]
+      },
+      life: {
+        title: "이탈리아 호텔에서 짐 보관 부탁하기",
+        intro: "체크아웃 후 짐을 맡기는 10줄 연습 대화입니다. 보관 가능 여부와 비용은 실제 호텔에 확인하세요.",
+        questions: ["Ask the hotel receptionist to store your bags after checkout."],
+        idea: "보관 가능 여부 → 찾는 시간 → 비용 → 보관증을 확인합니다.",
+        answer: "Guest: We're checking out. Could you store our bags?\nReceptionist: Of course. How many bags do you have?\nGuest: Two suitcases and a backpack.\nReceptionist: When will you collect them?\nGuest: Around four this afternoon. Is that okay?\nReceptionist: Yes, that's fine.\nGuest: Is there a charge?\nReceptionist: No, it's free for our guests.\nGuest: Great. Do we need a receipt?\nReceptionist: Yes. Keep this tag and show it when you return.",
+        vocab: [["Could you store our bags?", "짐을 보관해 주실 수 있나요?"], ["Is there a charge?", "비용이 있나요?"], ["Keep this tag", "이 보관표를 가지고 계세요"]]
+      }
+    },
     "2026-12-14": {
       current: {
         title: "배송된 의자에 문제가 있어 전화하기",
