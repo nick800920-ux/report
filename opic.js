@@ -205,6 +205,31 @@
   const dateKeyForDay = day => new Date(Date.UTC(2026, 9, 22 + day, 12)).toISOString().slice(0, 10);
   // Full topic pairs, keyed by the date they were shown.
   const dailyHistory = {
+    "2026-12-16": {
+      current: {
+        title: "예전과 달라진 운동 습관",
+        intro: "과거와 현재의 운동 습관을 비교하는 AL 연습 예시이며 실제 출제 문제는 아닙니다.",
+        questions: ["How have your exercise habits changed over the years? Compare what you used to do with what you do now."],
+        idea: "예전 운동 방식 → 바뀐 이유 → 현재 습관 → 장점과 아쉬움을 비교합니다.",
+        answer: "I used to spend an hour at the gym after work, but that became difficult once my children started school. These days, I take a brisk walk during lunch and stretch at home. Compared with my old routine, this feels less demanding and easier to maintain. I sometimes miss using the gym equipment, though. Still, short walks clear my head, and exercising regularly matters more to me now than working out for hours.",
+        vocab: [["used to spend", "예전에는 시간을 보내곤 했다"], ["take a brisk walk", "빠른 걸음으로 걷다"], ["Compared with", "~와 비교하면"], ["easier to maintain", "유지하기 더 쉬운"], ["clear my head", "머리를 맑게 하다"]],
+        tips: [
+          { expression: "I used to spend an hour at the gym", reason: "used to + 동사원형으로 지금과 다른 과거 습관부터 소개하세요.", example: "I used to go swimming every evening after work.", translation: "예전에는 퇴근 후 매일 저녁 수영하러 가곤 했습니다." },
+          { expression: "that became difficult once my children started school", reason: "once로 변화가 시작된 계기를 설명하면 과거와 현재가 자연스럽게 연결됩니다.", example: "That became difficult once my work schedule changed.", translation: "근무 일정이 바뀌고 나니 그렇게 하기가 어려워졌습니다." },
+          { expression: "Compared with my old routine", reason: "막연히 better라고 하기보다 비교 대상을 밝히고 구체적인 장점을 붙이세요.", example: "Compared with my old routine, walking is easier to fit into my day.", translation: "예전 습관과 비교하면 걷기는 하루 일정에 넣기가 더 쉽습니다." },
+          { expression: "I sometimes miss using the gym equipment, though", reason: "문장 끝 though로 현재 방식에도 아쉬운 점이 있다는 대비를 부드럽게 덧붙이세요.", example: "I sometimes miss exercising with my friends, though.", translation: "그래도 가끔 친구들과 함께 운동하던 것이 그립습니다." },
+          { expression: "exercising regularly matters more to me now than working out for hours", reason: "A matters more than B로 현재 중요하게 여기는 기준을 비교하며 마무리하세요. 두 행동 모두 -ing 형태로 맞춥니다.", example: "Staying active matters more to me than lifting heavy weights.", translation: "저에게는 무거운 역기를 드는 것보다 꾸준히 몸을 움직이는 것이 더 중요합니다." }
+        ]
+      },
+      life: {
+        title: "이탈리아 기차에서 좌석 찾기",
+        intro: "기차에 탑승해 객실과 좌석 위치를 묻는 10줄 연습 대화입니다. 객실 번호는 가상 예시입니다.",
+        questions: ["Ask a train attendant to help you find your reserved seats."],
+        idea: "표 보여주기 → 객실 위치 → 좌석 확인 → 짐 둘 곳을 묻습니다.",
+        answer: "Traveler: Excuse me, could you help us find our seats?\nAttendant: Certainly. May I see your tickets?\nTraveler: Here they are. Are we in the right carriage?\nAttendant: You need carriage six. This is carriage five.\nTraveler: Is that towards the front of the train?\nAttendant: Yes, just through that door.\nTraveler: Thank you. Are our seats together?\nAttendant: Yes, they're next to each other.\nTraveler: Where can we put our suitcases?\nAttendant: Please use the luggage rack near the door.",
+        vocab: [["the right carriage", "맞는 객실"], ["next to each other", "서로 나란히"], ["the luggage rack", "짐 보관 선반"]]
+      }
+    },
     "2026-12-15": {
       current: {
         title: "처음 요리하다 실수한 경험",
