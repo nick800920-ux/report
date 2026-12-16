@@ -19,7 +19,7 @@
     if (tab === 0) {
       const totals = {};
       (state.expenses || []).forEach(e => { totals[e[3]] = (totals[e[3]] || 0) + Number(e[2] || 0); });
-      box.innerHTML = '<h2>숙소·예약 비용</h2>' + (state.hotels || []).map(h => '<p><b>' + esc(h[0]) + ' · ' + esc(h[1]) + '</b><br>' + money(h[3]) + ' ' + esc(h[4]) + ' · ' + esc(h[2]) + ' 숙박 전체 금액</p>').join('') + '<hr><strong>기록된 전체 경비 · 통화별 합계</strong><p>' + Object.entries(totals).map(([currency, amount]) => money(amount) + ' ' + esc(currency)).join(' / ') + '</p><small>숙박·교통·입장권·투어 및 직접 입력한 지출 포함. 항공료·미입력 비용 제외, 확정 대기 항목도 포함됩니다.</small><p><button type="button" onclick="go(5)">비용 상세 보기 →</button></p>';
+      box.innerHTML = '<h2>숙소·예약 비용</h2>' + (state.hotels || []).map(h => '<p><b>' + esc(h[0]) + ' · ' + esc(h[1]) + '</b><br>' + money(h[3]) + ' ' + esc(h[4]) + ' · ' + esc(h[2]) + ' 숙박 전체 금액</p>').join('') + '<hr><strong>기록된 전체 경비 · 통화별 합계</strong><p>' + Object.entries(totals).map(([currency, amount]) => money(amount) + ' ' + esc(currency)).join(' / ') + '</p><small>숙박·교통·입장권·투어 및 직접 입력한 지출 포함. 항공료 포함 · 미입력 비용 제외, 확정 대기 항목도 포함됩니다.</small><p><button type="button" onclick="go(5)">비용 상세 보기 →</button></p>';
     } else {
       const hotel = (state.hotels || []).find(h => h[1] === state.days[day].hotel);
       if (!hotel) return;
