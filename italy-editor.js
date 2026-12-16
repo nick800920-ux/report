@@ -6,6 +6,29 @@
   bar.className = 'trip-tools';
   bar.innerHTML = '<button id="trip-save" type="button">💾 저장</button><button id="trip-reset" type="button">↺ 초기화</button><p id="trip-save-status" role="status">변경 내용은 이 기기의 브라우저에 저장됩니다. 홈페이지 원본·다른 기기에는 반영되지 않습니다.</p>';
   document.querySelector('main').prepend(bar);
+  const costButton = document.createElement('button');
+  costButton.type = 'button'; costButton.textContent = '💰 금액 보기';
+  costButton.onclick = () => go(5);
+  bar.insertBefore(costButton, bar.querySelector('p'));
+  const originalRender = window.render;
+  window.render = function () {
+    originalRender();
+    if (tab !== 0 && tab !== 1) return;
+    const box = document.createElement('section');
+    box.className = 'card'; box.id = 'visible-costs';
+    if (tab === 0) {
+      const totals = {};
+      (state.expenses || []).forEach(e => { totals[e[3]] = (totals[e[3]] || 0) + Number(e[2] || 0); });
+      box.innerHTML = '<h2>숙소·예약 비용</h2>' + (state.hotels || []).map(h => '<p><b>' + esc(h[0]) + ' · ' + esc(h[1]) + '</b><br>' + money(h[3]) + ' ' + esc(h[4]) + ' · ' + esc(h[2]) + ' 숙박 전체 금액</p>').join('') + '<hr><strong>기록된 전체 경비 · 통화별 합계</strong><p>' + Object.entries(totals).map(([currency, amount]) => money(amount) + ' ' + esc(currency)).join(' / ') + '</p><small>숙박·교통·입장권·투어 및 직접 입력한 지출 포함. 항공료·미입력 비용 제외, 확정 대기 항목도 포함됩니다.</small><p><button type="button" onclick="go(5)">비용 상세 보기 →</button></p>';
+    } else {
+      const hotel = (state.hotels || []).find(h => h[1] === state.days[day].hotel);
+      if (!hotel) return;
+      box.innerHTML = '<strong>숙박비 · ' + esc(hotel[1]) + '</strong><p class="big">' + money(hotel[3]) + ' ' + esc(hotel[4]) + '</p><small>' + esc(hotel[2]) + ' 숙박 전체 금액입니다. 1박 요금이 아닙니다.</small>';
+    }
+    document.getElementById('view').prepend(box);
+  };
+  if (new URLSearchParams(location.search).get('tab') === 'costs') tab = 5;
+  render();
   const dialog = document.createElement('dialog');
   dialog.id = 'trip-editor';
   dialog.innerHTML = '<form id="trip-edit-form"><h2>일정 수정</h2><label>시간<input name="time" placeholder="예: 09:30 또는 도착" required></label><label>장소<input name="place" required></label><label>설명<textarea name="description" rows="3"></textarea></label><div class="actions"><button type="submit">수정 내용 저장</button><button type="button" id="trip-edit-cancel">취소</button></div></form>';
